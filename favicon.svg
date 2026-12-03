@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 0 200 200"><style>path{fill:#101114}@media (prefers-color-scheme:dark){path{fill:#F4F2ED}}</style><path d="M91 1 111 21.5 106 48.5 41 70 20 48 83 28Z M181.5 94 156.5 67 33 104.5 8.5 79.5 0.5 106 25.5 133 149 95.5 173.5 120.5Z M91 199 71 178.5 76 151.5 141 130 162 152 99 172Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="2198" height="2198" viewBox="0 0 2198 2198">
+  <g id="blanco-fondo_negro" data-name="blanco-fondo negro" transform="translate(-0.211 -0.073)">
+    <rect id="Rectángulo_17" data-name="Rectángulo 17" width="2198" height="2198" transform="translate(0.211 0.073)"/>
+    <path id="negro" d="M698.6,1751.985l45.442-281.366,652.832-212.069,224.329,234.9-643.453,204.4-59.68,279.439ZM0,1024.331l90.3-263.1,248.1,263.1,1197.984-389.54,265.474,265.15-70.2,278.433-240.886-239.1-1236.435,379.1ZM191.948,454.8l650.734-205.18L909.524,0,1111.55,202.026,1061.316,454.8,398,672.236Z" transform="translate(190.368 114.736)" fill="#fff"/>
+  </g>
+</svg>
