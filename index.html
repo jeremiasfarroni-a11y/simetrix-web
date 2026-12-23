@@ -372,6 +372,21 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
 .hero p.lead{text-wrap:balance;max-width:640px}
 @media (min-width:561px) and (max-width:960px){.facts{grid-template-columns:1fr 1.5fr .9fr}.fact b{white-space:nowrap;font-size:22px}}
 @media (max-width:560px){.hero h1{font-size:min(8.4vw,46px);line-height:1.1}}
+/* escritorio: contenedor fluido hasta 1440 y portada 60/40 */
+@media (min-width:961px){
+  :root{--g:clamp(40px,3.9vw,64px);--max:calc(1440px + 2*var(--g))}
+  .nav ul{font-size:16px;gap:clamp(24px,2.5vw,40px)}
+  .nav .btn{font-size:15px}
+  .hero{padding-bottom:44px}
+  .hero-grid{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,3.4vw,56px)}
+  .hero h1{font-size:clamp(46px,4.85vw,72px)}
+  .trazo{max-width:520px}
+  .facts{margin-top:52px}
+  .fact span{font-size:clamp(15px,1.15vw,16px)}
+  .facts-note{font-size:15px}
+  #problemas{padding-top:40px!important}
+  .faq p{max-width:640px}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .rv,.rv>*,.rv .fact,.rv .bar i,.rv svg.bg,.hero h1.split .w>span,.hero .hero-copy-in{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
