@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simetrix · Growth marketing</title>
-<meta name="description" content="Estudio de growth marketing. Integramos adquisición, conversión, medición y optimización para mejorar los resultados comerciales de empresas y marcas.">
+<meta name="description" content="Estudio de growth marketing. Cruzamos tus campañas con tus ventas reales para decidir dónde invertir y qué mejorar primero.">
 <meta property="og:title" content="Simetrix · Growth marketing">
-<meta property="og:description" content="Estudio de growth marketing. Integramos adquisición, conversión, medición y optimización para mejorar los resultados comerciales de empresas y marcas.">
+<meta property="og:description" content="Estudio de growth marketing. Cruzamos tus campañas con tus ventas reales para decidir dónde invertir y qué mejorar primero.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.simetrix.com.ar/">
 <link rel="canonical" href="https://www.simetrix.com.ar/">
@@ -16,13 +16,12 @@
   "@type": "Organization",
   "name": "Simetrix",
   "alternateName": "Simetrix · Growth marketing",
-  "description": "Estudio de growth marketing. Del primer clic a la recompra.",
+  "description": "Estudio de growth marketing. Cruzamos tus campañas con tus ventas reales para decidir dónde invertir y qué mejorar primero.",
   "url": "https://www.simetrix.com.ar/",
   "logo": "https://www.simetrix.com.ar/logo.png",
   "email": "hola@simetrix.com.ar",
   "telephone": "+54 9 11 5478-9155",
   "areaServed": ["AR", "Latin America"],
-  "founder": {"@type": "Person", "name": "Jeremías Farroni", "sameAs": "https://www.linkedin.com/in/jeremiasfarroni"},
   "sameAs": [
     "https://www.instagram.com/simetrix.ok/",
     "https://www.linkedin.com/company/simetrix-hub"
@@ -69,10 +68,10 @@ h2{font-size:clamp(34px,5vw,60px)}
 
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-header.scrolled{background:rgba(244,242,237,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+header.scrolled{background:rgba(244,242,237,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px;font-weight:400;font-size:21px;letter-spacing:-.02em}
-.brand svg{width:26px;height:auto}
+.brand svg{width:148px;height:auto;fill:var(--ink)}
 .nav ul{list-style:none;display:flex;gap:30px;font-size:15px;font-weight:400}
 .nav ul a{color:var(--muted);transition:color .2s}
 .nav ul a:hover{color:var(--ink)}
@@ -87,16 +86,15 @@ header.scrolled{background:rgba(244,242,237,.86);backdrop-filter:blur(14px);-web
 .hero{padding:132px 0 64px;position:relative}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,320px);gap:clamp(40px,6vw,96px);align-items:center}
 .hero h1{font-size:clamp(38px,5.4vw,80px);margin:22px 0 26px;text-wrap:balance}
-.hero h1 em{font-style:normal;color:var(--accent);white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--accent)}
 .hero p.lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:520px}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
-.mark-big{width:100%;max-width:320px;justify-self:end}
-.mark-big path{fill:var(--ink)}
-.blade{opacity:0;animation:blade .9s cubic-bezier(.2,.7,.2,1) forwards}
-.blade:nth-child(1){animation-delay:.15s;--dx:-30px}
-.blade:nth-child(2){animation-delay:.3s;--dx:30px}
-.blade:nth-child(3){animation-delay:.45s;--dx:-30px}
-@keyframes blade{from{opacity:0;transform:translateX(var(--dx))}to{opacity:1;transform:none}}
+.trazo{position:relative;width:100%;max-width:480px;justify-self:end}
+#trazo{width:100%;height:auto}
+#trazo-control{position:absolute;right:0;bottom:0;width:44px;height:44px;padding:0;border:0;background:none;border-radius:50%;color:var(--muted);display:grid;place-items:center;cursor:pointer}
+#trazo-control:hover{color:var(--ink)}
+#trazo-control:focus-visible{outline:2px solid var(--accent);outline-offset:-4px;border-radius:50%}
+#trazo-control svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .facts{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .fact{padding:22px 24px 0 0}
 .fact+.fact{padding-left:24px;border-left:1px solid var(--line)}
@@ -176,6 +174,76 @@ form{background:#fff;border-radius:20px;padding:clamp(24px,4vw,40px);display:gri
 .f input:focus,.f textarea:focus,.f select:focus{outline:none;border-color:var(--accent);background:#fff}
 form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer;font-family:inherit}
 form .note{grid-column:1/-1;font-size:13px;color:var(--muted);text-align:center}
+
+/* problemas */
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.prob{background:var(--paper-2);border-radius:var(--r);padding:30px 28px 32px}
+.prob h3{font-size:clamp(23px,2.1vw,28px);line-height:1.18;text-wrap:balance}
+.prob p{color:var(--muted);font-size:16px;margin-top:18px}
+.facts-note{font-size:14px;color:var(--muted);margin-top:20px}
+@media (min-width:961px){.facts{grid-template-columns:1fr 1.35fr .85fr}.fact b{white-space:nowrap}}
+.band h2{font-size:clamp(28px,4.2vw,52px);max-width:none;position:relative;line-height:1.12}
+.band .btn{justify-self:start}
+/* resultados */
+.cases{margin-top:56px;border-top:1px solid var(--line-d)}
+.case{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,90px);padding:52px 0;border-bottom:1px solid var(--line-d)}
+.case small{font-size:15px;color:#A5A7AE;display:block}
+.case .big{font-family:var(--num);font-weight:800;font-size:clamp(64px,9.5vw,128px);line-height:1;letter-spacing:-.05em;margin:18px 0 12px;color:var(--accent-2)}
+.case h3{font-size:clamp(23px,2.3vw,30px);line-height:1.18;max-width:430px}
+.case .did{color:#D6D7DB;font-size:18px}
+.kpis{list-style:none;margin-top:26px}
+.kpis li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 0;border-top:1px solid var(--line-d);color:#B5B7BD;font-size:16px}
+.kpis b{font-family:var(--num);font-weight:700;color:var(--paper);white-space:nowrap}
+.case .foot-n{font-size:14px;color:#A5A7AE;margin-top:18px}
+/* servicios sobre claro */
+.lite .svc-head p{color:var(--muted)}
+.lite .svc-list{border-color:var(--line)}
+.lite .svc{border-bottom-color:var(--line);grid-template-columns:1fr 1.3fr}
+.lite .svc.rv::after{background:var(--line)}
+.lite .svc:hover h3{color:var(--accent)}
+.lite .svc p{color:var(--muted);font-size:18px}
+.svc-note{margin-top:26px;color:var(--muted);font-size:15px}
+.step .get{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-size:15px}
+/* planes */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:20px;padding:34px 30px;display:flex;flex-direction:column}
+.plan .pn{font-size:16px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:28px}
+.plan .pn i{font-style:normal;font-size:13px;background:var(--accent-2);color:var(--ink);border-radius:999px;padding:4px 12px}
+.plan h3{font-size:clamp(26px,2.5vw,33px);line-height:1.1;margin:20px 0 16px;text-wrap:balance}
+.plan>p{color:var(--muted);font-size:16px}
+.plan ul{list-style:none;margin:26px 0 30px}
+.plan li{padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.plan .btn{margin-top:auto;justify-content:center;border:1.5px solid var(--line)}
+.plan .btn:hover{border-color:var(--ink)}
+.plan.top{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan.top .pn,.plan.top>p{color:#B5B7BD}
+.plan.top li{border-color:var(--line-d)}
+.plan.top .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.plan.top .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+/* preguntas */
+.faq-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;margin-top:28px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 0;font-size:20px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--accent)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);padding:0 40px 24px 0}
+/* formulario */
+.f label span{color:var(--muted)}
+.f select{appearance:none;-webkit-appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101114' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px}
+.f .err{font-size:13px;color:#B3261E;display:none}
+.f.bad .err{display:block}
+.f.bad input,.f.bad select{border-color:#B3261E}
+.hp{position:absolute;left:-9999px}
+.done{background:#fff;border-radius:20px;padding:clamp(28px,4vw,48px);align-self:start}
+.done h3{font-size:32px;line-height:1.1}
+.done p{color:var(--muted);margin:14px 0 26px}
+.done .btn{max-width:100%;white-space:normal}
+[hidden]{display:none!important}
+.wa{transition:transform .2s,opacity .25s,visibility .25s}
+.wa.off{opacity:0;visibility:hidden}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 
 /* footer */
 footer{padding:70px 0 40px;border-top:1px solid var(--line)}
@@ -262,8 +330,11 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   .hero{padding-top:120px}
   .hero-grid{grid-template-columns:1fr}
   .hero h1{font-size:clamp(40px,7.4vw,64px)}
-  .mark-big{display:none}
-  .about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .hero-grid{gap:20px}
+  .trazo{max-width:300px;justify-self:center}
+  .contact-grid,.faq-grid,.case{grid-template-columns:1fr;gap:36px}
+  .lite .svc{grid-template-columns:1fr}
+  .probs,.plans{grid-template-columns:1fr}
   .pillars{grid-template-columns:1fr}
   .svc{grid-template-columns:1fr;gap:10px}
   .svc .num{padding:0}
@@ -292,9 +363,18 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   .ci{flex-direction:column;align-items:flex-start;gap:4px}
   .ci a,.ci span{text-align:left}
 }
+/* portada */
+.label{font-size:14px;letter-spacing:.06em}
+.hero .label.tag{font-size:clamp(18px,1.7vw,22px);letter-spacing:-.005em;text-transform:none;color:var(--ink);align-items:center;gap:12px;line-height:1.3}
+.hero .label.tag::before{width:10px;height:10px;margin:0}
+.hero h1{text-wrap:initial}
+@media (min-width:961px){.hero-grid{grid-template-columns:max-content minmax(0,1fr);gap:40px}.hero h1{font-size:clamp(48px,5.3vw,72px);white-space:nowrap}}
+.hero p.lead{text-wrap:balance;max-width:640px}
+@media (min-width:561px) and (max-width:960px){.facts{grid-template-columns:1fr 1.5fr .9fr}.fact b{white-space:nowrap;font-size:22px}}
+@media (max-width:560px){.hero h1{font-size:min(8.4vw,46px);line-height:1.1}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .blade,.rv,.rv>*,.rv .fact,.rv .bar i,.rv svg.bg,.hero h1.split .w>span,.hero .hero-copy-in{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
+  .rv,.rv>*,.rv .fact,.rv .bar i,.rv svg.bg,.hero h1.split .w>span,.hero .hero-copy-in{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
   .rv::after{transform:none!important}
   .label.rv::before{transform:none!important}
 }
@@ -305,18 +385,19 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="mark" viewBox="0 0 182 200"><path d="M91 1 111 21.5 106 48.5 41 70 20 48 83 28Z M181.5 94 156.5 67 33 104.5 8.5 79.5 0.5 106 25.5 133 149 95.5 173.5 120.5Z M91 199 71 178.5 76 151.5 141 130 162 152 99 172Z"/></symbol>
+    <symbol id="logo" viewBox="0 0 1940 467"><path d="M207.5 457.8C196.7 446.7 180.0 429.5 171.4 420.6C166.6 415.8 165.0 413.8 165.2 413.2C165.4 412.7 165.7 410.9 166.0 409.2C166.6 405.6 167.4 400.6 168.0 396.5C168.3 395.0 168.7 392.2 169.0 390.2C169.8 385.3 170.4 381.5 171.0 378.1C171.2 376.5 171.7 373.7 172.0 371.8C172.3 369.8 172.8 367.0 173.0 365.4C173.3 363.8 173.7 361.2 174.0 359.6C174.2 358.0 174.7 355.1 175.0 353.0C175.7 348.3 176.3 347.4 179.3 346.6C180.7 346.2 188.5 343.7 196.8 340.9C212.5 335.8 222.4 332.5 241.0 326.5C247.2 324.5 256.9 321.3 262.5 319.5C268.1 317.7 277.8 314.5 284.0 312.5C290.2 310.5 299.2 307.6 304.0 306.0C308.8 304.4 315.1 302.4 318.0 301.5C323.3 299.9 324.0 299.6 326.6 298.6C329.5 297.4 330.7 297.8 333.5 300.9C334.9 302.5 338.2 305.9 340.7 308.5C343.2 311.1 349.9 318.1 355.5 324.0C361.1 329.9 368.0 337.1 370.8 340.0C380.9 350.5 382.9 352.7 382.6 353.0C382.4 353.2 380.4 353.9 378.2 354.6C376.1 355.3 371.2 356.8 367.5 358.0C363.8 359.2 358.8 360.8 356.5 361.5C354.2 362.3 349.2 363.8 345.5 365.0C341.8 366.2 336.2 368.0 333.0 369.0C329.8 370.0 326.2 371.1 325.0 371.5C323.8 371.9 320.8 372.8 318.5 373.5C316.2 374.3 311.2 375.8 307.5 377.0C303.8 378.2 298.8 379.7 296.5 380.5C294.2 381.2 289.9 382.6 287.0 383.5C284.1 384.4 279.8 385.8 277.5 386.5C275.2 387.3 270.2 388.8 266.5 390.0C262.8 391.2 257.8 392.8 255.5 393.5C253.2 394.3 248.2 395.8 244.5 397.0C240.8 398.2 236.3 399.6 234.5 400.2C230.9 401.5 231.2 401.0 229.4 409.2C228.9 412.0 228.2 415.0 228.0 416.0C227.8 417.0 227.1 420.1 226.5 423.0C225.9 425.9 225.2 429.1 224.9 430.2C224.7 431.4 224.3 433.4 224.0 434.8C223.7 436.1 223.3 438.1 223.1 439.2C222.8 440.4 222.1 443.6 221.5 446.5C220.9 449.4 220.2 452.6 219.9 453.8C219.7 454.9 219.3 456.9 219.0 458.2C217.7 464.7 217.2 466.7 216.8 466.8C216.5 466.8 212.3 462.8 207.5 457.8ZM1118.2 379.5C1105.1 378.2 1099.7 377.2 1090.2 374.4C1087.5 373.6 1084.3 372.5 1083.1 372.0C1082.0 371.4 1080.9 371.0 1080.8 371.0C1080.0 371.0 1072.6 367.4 1065.9 363.9C1054.4 357.7 1041.4 346.6 1032.1 334.8C1028.8 330.7 1024.0 323.8 1024.0 323.2C1024.0 323.0 1023.6 322.3 1023.1 321.6C1021.1 318.8 1016.8 310.6 1015.3 307.0C1014.8 305.8 1014.1 304.1 1013.8 303.2C1012.9 301.4 1010.5 294.7 1010.0 292.8C1003.8 270.4 1002.6 253.3 1005.5 229.5C1006.1 225.1 1006.2 224.5 1008.0 216.5C1009.1 211.5 1009.3 211.1 1011.2 205.0C1019.5 179.1 1036.1 157.0 1058.3 142.1C1063.0 139.0 1072.0 134.1 1076.2 132.5C1081.2 130.6 1085.9 128.9 1089.0 128.0C1091.1 127.4 1093.3 126.8 1094.0 126.5C1096.7 125.6 1102.7 124.6 1111.2 123.4C1117.2 122.6 1140.5 122.6 1145.8 123.5C1151.2 124.3 1158.2 125.6 1162.5 126.6C1165.4 127.3 1173.5 129.9 1174.6 130.5C1175.1 130.8 1175.7 131.0 1176.0 131.0C1176.9 131.0 1186.7 135.6 1190.4 137.8C1191.6 138.5 1194.7 140.4 1197.2 142.1C1201.4 145.0 1203.3 146.3 1207.2 149.5C1211.0 152.5 1222.6 164.8 1225.6 169.0C1238.4 186.8 1246.0 205.3 1249.5 227.0C1250.7 235.1 1251.0 239.6 1251.1 252.2L1251.2 265.8L1147.3 265.9C1090.1 265.9 1043.1 266.2 1042.9 266.4C1042.4 266.9 1043.7 274.4 1045.4 280.0C1046.0 282.3 1046.8 284.9 1047.0 285.8C1047.2 286.6 1047.7 288.2 1048.2 289.3C1048.7 290.4 1049.3 291.7 1049.5 292.2C1053.9 303.9 1063.9 318.0 1073.5 326.2C1076.0 328.3 1086.6 335.5 1088.5 336.3C1089.2 336.6 1091.1 337.5 1092.7 338.2C1095.5 339.5 1103.3 342.2 1107.8 343.4C1118.5 346.4 1135.5 346.8 1149.0 344.5C1153.2 343.7 1163.4 340.4 1167.2 338.5C1168.8 337.7 1170.3 337.0 1170.6 337.0C1171.0 337.0 1178.5 332.2 1179.0 331.5C1179.1 331.4 1180.2 330.6 1181.2 329.8C1187.0 325.6 1194.1 317.7 1200.0 309.0L1203.2 304.2L1223.0 304.1C1234.3 304.0 1242.9 304.2 1243.1 304.4C1243.4 304.7 1243.3 305.6 1242.8 306.7C1242.4 307.7 1241.6 309.3 1241.2 310.4C1230.3 335.9 1207.9 359.2 1184.2 369.5C1182.9 370.1 1181.1 370.9 1180.2 371.3C1176.1 373.1 1167.1 375.7 1158.8 377.4C1148.1 379.6 1129.5 380.6 1118.2 379.5ZM484.6 251.4L484.8 126.8L503.2 126.8L521.8 126.8L521.8 251.2L521.8 375.8L503.1 375.9L484.5 376.0L484.6 251.4ZM586.7 375.4C586.6 375.0 586.6 319.0 586.6 250.8L586.8 126.8L605.4 126.6L624.0 126.5L624.0 145.0C624.0 155.2 624.2 163.5 624.4 163.5C624.6 163.5 625.4 162.5 626.2 161.2C632.3 151.5 648.9 136.3 658.8 131.3C666.4 127.5 673.3 125.3 683.8 123.6C690.8 122.3 709.6 122.6 715.2 123.9C716.4 124.2 718.6 124.7 720.2 125.0C723.2 125.6 726.7 126.6 728.8 127.5C729.3 127.7 731.1 128.4 732.8 129.0C734.4 129.7 736.4 130.6 737.2 131.0C738.1 131.5 740.5 132.8 742.7 134.0C754.6 140.4 769.5 155.2 775.2 166.0C777.5 170.4 778.9 172.5 779.5 172.5C779.7 172.5 780.2 171.8 780.6 170.9C783.2 165.4 796.0 150.6 803.0 144.8C805.1 143.2 806.9 141.6 807.0 141.5C807.5 140.9 815.1 135.9 818.2 134.2C828.6 128.3 835.6 125.9 849.8 123.4C854.0 122.6 874.5 122.6 877.6 123.4C878.8 123.7 881.1 124.2 882.8 124.5C888.7 125.8 895.5 127.8 896.3 128.7C896.5 128.9 897.0 129.0 897.4 129.0C898.2 129.0 902.4 131.1 909.2 135.0C911.2 136.1 915.5 139.0 916.0 139.5C916.1 139.7 917.0 140.3 918.0 141.0C930.4 149.5 944.9 169.1 950.5 185.0C950.8 186.0 951.3 187.2 951.5 187.8C951.7 188.3 952.2 189.8 952.5 191.0C952.9 192.2 953.3 193.9 953.6 194.8C954.4 197.5 955.5 204.1 956.3 210.0C956.9 214.8 957.0 229.2 957.0 295.9L957.0 376.0L938.5 376.0L920.0 376.0L920.0 300.6C920.0 217.4 919.9 213.7 916.9 203.2C910.0 179.1 893.2 162.7 870.1 157.7C864.8 156.5 849.8 156.5 844.8 157.7C842.8 158.2 840.5 158.8 839.5 159.0C822.8 163.0 803.9 177.9 798.0 191.9C797.7 192.5 797.1 194.0 796.5 195.3C795.2 198.2 793.6 203.0 792.9 206.2C790.8 216.5 790.9 212.1 790.7 296.1L790.4 376.0L771.8 375.9L753.2 375.8L753.0 295.2C752.8 242.9 752.5 213.7 752.1 211.8C747.8 186.6 731.8 166.2 711.5 159.8C703.0 157.2 700.3 156.8 691.2 156.8C679.6 156.8 671.7 158.4 662.6 162.6C660.9 163.4 659.4 164.0 659.2 164.0C658.1 164.0 647.4 171.9 643.8 175.4C635.2 183.9 630.9 190.8 627.6 201.8C626.1 206.6 625.6 209.1 624.5 216.8C624.2 219.2 624.0 247.6 624.0 298.2L624.0 376.0L605.5 376.0C591.1 376.0 586.9 375.9 586.7 375.4ZM1324.3 375.7C1324.2 375.5 1324.0 326.8 1324.0 267.4L1324.0 159.5L1298.6 159.4L1273.2 159.2L1273.2 143.0L1273.2 126.8L1298.6 126.6L1324.0 126.5L1324.1 82.1L1324.2 37.8L1342.8 37.8L1361.2 37.8L1361.5 82.0L1361.8 126.2L1390.4 126.4L1419.0 126.5L1419.0 143.0L1419.0 159.5L1390.4 159.6L1361.8 159.8L1361.6 267.9L1361.5 376.0L1343.1 376.0C1333.0 376.0 1324.5 375.9 1324.3 375.7ZM1460.0 251.2L1460.0 126.5L1478.5 126.5L1497.0 126.5L1497.0 156.5C1497.0 173.0 1497.2 186.5 1497.4 186.5C1497.6 186.5 1498.1 185.7 1498.4 184.6C1499.5 181.7 1505.0 170.5 1506.6 168.2C1507.4 167.0 1508.0 165.9 1508.0 165.8C1508.0 164.8 1516.0 155.0 1520.5 150.5C1525.0 146.0 1534.8 138.0 1535.8 138.0C1535.9 138.0 1537.0 137.3 1538.2 136.5C1540.6 134.9 1550.7 129.8 1555.0 128.1C1562.2 125.2 1574.3 123.1 1584.5 122.9L1591.2 122.8L1591.2 141.2L1591.2 159.8L1587.0 159.9C1580.2 160.0 1573.3 161.0 1564.0 163.0C1540.4 168.2 1516.3 192.1 1505.5 221.0C1504.6 223.3 1503.7 225.7 1503.5 226.2C1503.3 226.8 1502.8 228.3 1502.5 229.5C1502.2 230.7 1501.7 232.4 1501.5 233.2C1497.4 248.0 1497.0 254.6 1497.0 320.9L1497.0 376.0L1478.5 376.0L1460.0 376.0L1460.0 251.2ZM1632.0 251.2L1632.0 126.5L1650.5 126.5L1669.0 126.5L1669.0 251.2L1669.0 376.0L1650.5 376.0L1632.0 376.0L1632.0 251.2ZM1704.0 375.7C1704.0 375.4 1715.2 360.5 1771.6 285.2C1786.7 265.1 1799.1 248.3 1799.3 247.9C1799.4 247.4 1796.9 243.6 1792.9 238.2C1789.2 233.3 1781.5 223.0 1775.8 215.4C1765.8 201.9 1757.3 190.5 1734.0 159.2C1727.9 151.0 1719.9 140.4 1716.4 135.7C1712.9 131.0 1710.0 127.0 1710.0 126.8C1710.0 126.6 1720.7 126.5 1733.7 126.5L1757.4 126.5L1759.1 129.1C1760.1 130.6 1761.8 133.0 1762.9 134.5C1763.9 136.0 1768.1 142.1 1772.0 147.9C1776.0 153.8 1782.5 163.4 1786.5 169.2C1804.7 196.0 1809.1 202.4 1814.9 211.0C1818.3 216.1 1821.2 220.3 1821.3 220.4C1821.8 221.0 1824.0 217.9 1834.3 202.5C1840.5 193.3 1846.5 184.4 1847.7 182.8C1848.9 181.1 1855.9 170.6 1863.4 159.5C1870.9 148.4 1878.9 136.4 1881.3 132.9L1885.7 126.5L1909.3 126.5C1929.6 126.5 1933.0 126.6 1933.0 127.2C1933.0 127.6 1932.8 128.1 1932.6 128.2C1932.1 128.5 1931.8 128.9 1908.8 159.6C1877.2 201.9 1859.7 225.4 1851.9 235.8C1847.6 241.6 1843.9 246.7 1843.7 247.1C1843.6 247.5 1844.3 249.0 1845.6 250.5C1846.8 252.0 1860.2 269.9 1875.5 290.2C1890.8 310.6 1911.4 338.1 1921.4 351.3C1931.4 364.6 1939.5 375.5 1939.5 375.7C1939.5 375.9 1928.8 376.0 1915.8 376.0L1892.1 376.0L1886.9 368.4C1884.0 364.2 1879.6 357.8 1877.1 354.1C1874.6 350.5 1870.4 344.5 1867.9 340.9C1865.4 337.2 1861.3 331.3 1858.8 327.8C1856.3 324.2 1851.8 317.6 1848.8 313.2C1842.3 303.8 1836.5 295.5 1831.0 287.5C1828.8 284.3 1825.9 280.2 1824.7 278.4C1823.4 276.5 1822.1 275.0 1821.8 275.0C1821.2 275.0 1820.5 276.0 1814.5 284.8C1812.4 287.8 1809.0 292.6 1807.0 295.5C1805.0 298.4 1801.4 303.6 1799.0 307.0C1796.6 310.4 1793.0 315.6 1791.0 318.5C1789.0 321.4 1785.4 326.4 1783.2 329.8C1780.9 333.1 1777.2 338.3 1775.0 341.5C1772.8 344.7 1769.2 349.8 1767.0 353.0C1761.1 361.6 1759.2 364.2 1754.9 370.4L1750.9 376.0L1727.4 376.0C1714.5 376.0 1704.0 375.9 1704.0 375.7ZM59.7 311.1C59.4 310.9 56.4 307.5 53.0 303.5C49.6 299.5 46.7 296.1 46.5 296.0C46.3 295.9 43.4 292.5 40.0 288.5C36.6 284.5 33.7 281.1 33.5 281.0C33.4 280.9 29.1 275.9 24.0 270.0C18.9 264.1 14.7 259.1 14.5 259.0C14.3 258.9 11.4 255.5 8.0 251.5C4.6 247.5 1.4 243.9 0.9 243.4C-0.0 242.6 -0.3 241.4 0.3 240.8C0.5 240.7 2.0 236.6 3.6 231.9C10.4 212.0 11.6 208.3 15.0 198.5C16.9 192.9 19.1 186.5 19.8 184.4C20.6 182.2 21.3 180.5 21.5 180.5C21.7 180.5 23.2 181.9 24.8 183.6C31.3 190.5 44.0 204.0 47.8 208.0C53.0 213.5 54.3 214.9 68.1 229.6C74.5 236.4 80.0 242.0 80.3 242.0C80.7 242.0 85.6 240.5 91.3 238.6C97.1 236.7 107.5 233.3 114.5 231.0C121.5 228.7 131.2 225.6 136.0 224.0C140.8 222.4 150.5 219.3 157.5 217.0C164.5 214.7 174.9 211.4 180.5 209.5C186.1 207.7 195.8 204.5 202.0 202.5C208.2 200.5 217.9 197.3 223.5 195.5C229.1 193.6 239.5 190.3 246.5 188.0C253.5 185.7 263.9 182.4 269.5 180.5C275.1 178.7 284.8 175.5 291.0 173.5C297.2 171.5 306.9 168.3 312.5 166.5C318.1 164.7 326.5 162.0 331.0 160.5C335.5 159.1 344.6 156.1 351.2 153.9L363.2 149.9L394.6 181.3C420.3 207.0 426.0 212.9 425.7 213.8C425.6 214.3 425.2 215.6 425.0 216.6C424.7 217.7 424.3 219.4 424.0 220.5C423.7 221.6 423.3 223.3 423.0 224.4C422.8 225.4 420.1 236.2 417.0 248.2C410.9 272.1 410.6 273.4 410.1 276.0C409.9 277.0 409.5 277.8 409.2 277.8C408.8 277.8 396.0 265.2 380.5 249.9L352.4 222.0L348.8 223.0C346.9 223.6 344.0 224.5 342.5 225.0C339.6 225.9 335.0 227.3 329.2 229.0C327.3 229.6 323.8 230.7 321.5 231.5C319.2 232.2 315.6 233.4 313.5 234.0C311.4 234.6 309.2 235.3 308.5 235.5C307.5 235.9 302.4 237.4 295.2 239.5C294.4 239.8 292.4 240.4 290.8 240.9C289.1 241.4 286.1 242.4 284.0 243.0C281.9 243.6 279.0 244.5 277.5 245.0C276.0 245.5 273.1 246.4 271.0 247.0C268.9 247.6 266.0 248.5 264.5 249.0C263.0 249.5 260.1 250.4 258.0 251.0C255.9 251.6 252.9 252.6 251.2 253.1C249.6 253.6 247.6 254.2 246.8 254.5C239.6 256.6 234.5 258.1 233.5 258.5C232.8 258.7 229.9 259.6 227.0 260.5C224.1 261.4 221.2 262.2 220.5 262.5C219.8 262.7 217.6 263.4 215.5 264.0C213.4 264.6 210.5 265.5 209.0 266.0C207.5 266.5 204.6 267.4 202.5 268.0C200.4 268.6 197.5 269.5 196.0 270.0C194.5 270.5 191.6 271.4 189.5 272.0C187.4 272.6 184.5 273.5 183.0 274.0C181.5 274.5 178.6 275.4 176.5 276.0C174.4 276.6 172.2 277.3 171.5 277.5C170.8 277.7 167.9 278.6 165.0 279.5C162.1 280.4 159.2 281.3 158.5 281.5C157.8 281.7 154.9 282.6 152.0 283.5C149.1 284.4 146.2 285.2 145.5 285.5C144.8 285.7 142.6 286.4 140.5 287.0C138.4 287.6 135.5 288.5 134.0 289.0C132.5 289.5 129.6 290.4 127.5 291.0C125.4 291.6 122.5 292.5 121.0 293.0C119.5 293.5 116.6 294.4 114.5 295.0C112.4 295.6 109.5 296.5 108.0 297.0C106.5 297.5 103.6 298.4 101.5 299.0C99.4 299.6 97.2 300.3 96.5 300.5C95.8 300.7 92.9 301.6 90.0 302.5C87.1 303.4 84.2 304.3 83.5 304.5C82.8 304.7 79.9 305.6 77.0 306.5C74.1 307.4 69.8 308.7 67.5 309.5C62.2 311.2 60.4 311.6 59.7 311.1ZM1212.0 230.0C1212.0 228.5 1210.4 221.3 1209.5 218.5C1209.3 217.8 1208.8 216.2 1208.5 215.0C1208.1 213.8 1207.6 212.5 1207.4 212.3C1207.2 212.0 1207.0 211.5 1207.0 211.2C1207.0 209.3 1200.7 197.0 1197.2 191.9C1188.6 179.5 1178.6 170.5 1167.2 165.1C1159.0 161.1 1152.4 159.1 1142.5 157.4C1137.9 156.7 1117.8 156.7 1114.0 157.4C1112.5 157.7 1109.8 158.2 1108.0 158.5C1104.4 159.2 1103.2 159.5 1098.7 161.0C1097.0 161.5 1095.4 162.0 1095.0 162.0C1094.1 162.0 1086.1 165.9 1084.5 167.1C1083.8 167.6 1081.6 169.1 1079.5 170.4C1063.9 180.4 1049.7 202.2 1044.5 224.0C1043.2 229.6 1043.0 230.6 1043.3 231.0C1043.4 231.3 1076.5 231.5 1127.8 231.5L1212.0 231.5L1212.0 230.0ZM85.9 150.4C81.4 145.6 72.1 135.8 65.2 128.5C58.4 121.2 51.2 113.7 49.4 111.8C45.4 107.6 45.4 107.4 48.1 106.6C51.3 105.6 62.9 102.0 66.0 101.0C67.5 100.5 69.8 99.8 71.0 99.5C72.2 99.1 75.2 98.2 77.5 97.5C79.8 96.7 84.8 95.2 88.5 94.0C92.2 92.8 97.2 91.3 99.5 90.5C101.8 89.8 106.8 88.2 110.5 87.0C114.2 85.8 119.2 84.3 121.5 83.5C123.8 82.8 128.1 81.4 131.0 80.5C133.9 79.6 137.5 78.5 139.0 78.0C140.5 77.5 144.8 76.2 148.5 75.0C152.2 73.8 156.5 72.5 158.0 72.0C159.5 71.5 163.8 70.2 167.5 69.0C171.2 67.8 175.5 66.5 177.0 66.0C178.5 65.5 182.8 64.1 186.5 63.0C197.6 59.5 197.9 59.4 198.7 58.8C199.1 58.5 199.9 56.5 200.5 54.2C201.1 52.0 202.0 48.6 202.5 46.6C203.1 44.6 203.9 41.3 204.5 39.3C205.0 37.2 205.9 33.8 206.5 31.8C207.0 29.7 207.9 26.3 208.5 24.3C209.0 22.2 209.9 18.9 210.5 16.9C211.0 14.9 211.8 11.9 212.2 10.2C212.7 8.6 213.4 6.1 213.7 4.8C214.6 1.6 215.0 0.5 215.4 0.5C215.6 0.5 226.3 11.0 239.2 23.9L262.6 47.4L262.3 50.1C262.1 51.5 261.7 53.5 261.5 54.5C261.3 55.5 260.8 57.6 260.5 59.2C260.2 60.9 259.7 63.1 259.5 64.2C259.3 65.3 258.8 67.6 258.5 69.2C258.2 70.9 257.7 73.2 257.5 74.2C257.3 75.3 256.8 77.6 256.5 79.2C256.2 80.9 255.7 83.2 255.5 84.2C255.3 85.3 254.8 87.5 254.5 89.0C251.5 104.4 250.9 107.3 250.6 107.5C250.4 107.7 247.9 108.6 245.0 109.5C242.1 110.4 232.4 113.5 223.5 116.5C214.6 119.4 199.5 124.4 190.0 127.5C180.5 130.6 165.4 135.6 156.5 138.5C138.4 144.5 104.6 155.5 99.2 157.3C97.3 157.9 95.4 158.6 95.0 158.7C94.4 158.9 91.8 156.5 85.9 150.4ZM483.3 84.7C483.1 84.5 483.0 73.5 483.0 60.2L483.0 36.0L503.1 36.1L523.2 36.2L523.4 59.5C523.5 72.3 523.4 83.3 523.3 83.9L523.0 85.0L503.3 85.0C492.5 85.0 483.5 84.8 483.3 84.7ZM1630.8 84.7C1630.7 84.5 1630.5 73.5 1630.5 60.2L1630.5 36.0L1650.6 36.1L1670.8 36.2L1670.8 60.5L1670.8 84.8L1651.0 84.9C1640.1 85.0 1631.0 84.9 1630.8 84.7Z"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
 </svg>
 
 <header id="top">
   <nav class="wrap nav" aria-label="Principal">
-    <a href="#inicio" class="brand" aria-label="Simetrix, inicio"><svg viewBox="0 0 182 200" aria-hidden="true"><use href="#mark"/></svg>Simetrix</a>
+    <a href="#inicio" class="brand" aria-label="Simetrix, inicio"><svg viewBox="0 0 1940 467" aria-hidden="true"><use href="#logo"/></svg></a>
     <ul>
-      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#resultados">Resultados</a></li>
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#proceso">Proceso</a></li>
-      <li><a href="#trayectoria">Trayectoria</a></li>
+      <li><a href="#proceso">Cómo trabajamos</a></li>
+      <li><a href="#planes">Planes</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a href="#contacto" class="btn btn-primary">Hablemos <svg><use href="#arrow"/></svg></a>
@@ -329,84 +410,215 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="label"><span class="lt"><span class="l1">Growth marketing</span><span class="sep"> · </span><span>Entendemos negocios. Impulsamos crecimiento.</span></span></div>
-        <h1>Estrategia digital para marcas que quieren <em>crecer de verdad.</em></h1>
-        <p class="lead">Conseguimos clientes, los convertimos y hacemos que vuelvan a comprar. Estrategia, pauta, contenido, creatividad y datos como un solo sistema.</p>
+        <div class="label tag">Estudio de growth marketing</div>
+        <h1>Entendemos negocios. <br><em>Impulsamos crecimiento.</em></h1>
+        <p class="lead">Cruzamos tus campañas con tus ventas reales para detectar dónde perdés plata y decidir qué mejorar primero.</p>
         <div class="ctas">
-          <a href="#contacto" class="btn btn-primary">Quiero escalar mi marca <svg><use href="#arrow"/></svg></a>
-          <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+          <a href="#contacto" class="btn btn-primary">Contanos qué querés mejorar <svg><use href="#arrow"/></svg></a>
+          <a href="#resultados" class="btn btn-ghost">Ver resultados</a>
         </div>
       </div>
-      <svg class="mark-big" viewBox="0 0 182 200" aria-hidden="true">
-        <path class="blade" d="M91 1 111 21.5 106 48.5 41 70 20 48 83 28Z"/>
-        <path class="blade" d="M181.5 94 156.5 67 33 104.5 8.5 79.5 0.5 106 25.5 133 149 95.5 173.5 120.5Z"/>
-        <path class="blade" d="M91 199 71 178.5 76 151.5 141 130 162 152 99 172Z"/>
+        <div class="trazo"><svg id="trazo" viewBox="-10 -7.5 500 375" aria-hidden="true">
+        <defs>
+          <pattern id="tz-puntos" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#101114"/></pattern>
+          <mask id="tz-mascara" maskUnits="userSpaceOnUse" x="0" y="0" width="480" height="360"><path id="tz-eje" d="M24 320 50 218 105 189 166 250 282 110 329 153 388 123 410 46" fill="none" stroke="#fff" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/></mask>
+          <clipPath id="tz-corte"><rect id="tz-ventana" x="0" y="0" width="480" height="360"/></clipPath>
+        </defs>
+        <g id="tz-fondo"><rect width="480" height="360" fill="url(#tz-puntos)" opacity=".2"/><path d="M14 346 452 14" stroke="#101114" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="2 8" stroke-linecap="round"/></g>
+        <g clip-path="url(#tz-corte)"><path id="tz-letras" opacity="0" transform="translate(40 131.86) scale(0.20619)" fill="#101114" d="M1118.2 379.5C1105.1 378.2 1099.7 377.2 1090.2 374.4C1087.5 373.6 1084.3 372.5 1083.1 372.0C1082.0 371.4 1080.9 371.0 1080.8 371.0C1080.0 371.0 1072.6 367.4 1065.9 363.9C1054.4 357.7 1041.4 346.6 1032.1 334.8C1028.8 330.7 1024.0 323.8 1024.0 323.2C1024.0 323.0 1023.6 322.3 1023.1 321.6C1021.1 318.8 1016.8 310.6 1015.3 307.0C1014.8 305.8 1014.1 304.1 1013.8 303.2C1012.9 301.4 1010.5 294.7 1010.0 292.8C1003.8 270.4 1002.6 253.3 1005.5 229.5C1006.1 225.1 1006.2 224.5 1008.0 216.5C1009.1 211.5 1009.3 211.1 1011.2 205.0C1019.5 179.1 1036.1 157.0 1058.3 142.1C1063.0 139.0 1072.0 134.1 1076.2 132.5C1081.2 130.6 1085.9 128.9 1089.0 128.0C1091.1 127.4 1093.3 126.8 1094.0 126.5C1096.7 125.6 1102.7 124.6 1111.2 123.4C1117.2 122.6 1140.5 122.6 1145.8 123.5C1151.2 124.3 1158.2 125.6 1162.5 126.6C1165.4 127.3 1173.5 129.9 1174.6 130.5C1175.1 130.8 1175.7 131.0 1176.0 131.0C1176.9 131.0 1186.7 135.6 1190.4 137.8C1191.6 138.5 1194.7 140.4 1197.2 142.1C1201.4 145.0 1203.3 146.3 1207.2 149.5C1211.0 152.5 1222.6 164.8 1225.6 169.0C1238.4 186.8 1246.0 205.3 1249.5 227.0C1250.7 235.1 1251.0 239.6 1251.1 252.2L1251.2 265.8L1147.3 265.9C1090.1 265.9 1043.1 266.2 1042.9 266.4C1042.4 266.9 1043.7 274.4 1045.4 280.0C1046.0 282.3 1046.8 284.9 1047.0 285.8C1047.2 286.6 1047.7 288.2 1048.2 289.3C1048.7 290.4 1049.3 291.7 1049.5 292.2C1053.9 303.9 1063.9 318.0 1073.5 326.2C1076.0 328.3 1086.6 335.5 1088.5 336.3C1089.2 336.6 1091.1 337.5 1092.7 338.2C1095.5 339.5 1103.3 342.2 1107.8 343.4C1118.5 346.4 1135.5 346.8 1149.0 344.5C1153.2 343.7 1163.4 340.4 1167.2 338.5C1168.8 337.7 1170.3 337.0 1170.6 337.0C1171.0 337.0 1178.5 332.2 1179.0 331.5C1179.1 331.4 1180.2 330.6 1181.2 329.8C1187.0 325.6 1194.1 317.7 1200.0 309.0L1203.2 304.2L1223.0 304.1C1234.3 304.0 1242.9 304.2 1243.1 304.4C1243.4 304.7 1243.3 305.6 1242.8 306.7C1242.4 307.7 1241.6 309.3 1241.2 310.4C1230.3 335.9 1207.9 359.2 1184.2 369.5C1182.9 370.1 1181.1 370.9 1180.2 371.3C1176.1 373.1 1167.1 375.7 1158.8 377.4C1148.1 379.6 1129.5 380.6 1118.2 379.5ZM484.6 251.4L484.8 126.8L503.2 126.8L521.8 126.8L521.8 251.2L521.8 375.8L503.1 375.9L484.5 376.0L484.6 251.4ZM586.7 375.4C586.6 375.0 586.6 319.0 586.6 250.8L586.8 126.8L605.4 126.6L624.0 126.5L624.0 145.0C624.0 155.2 624.2 163.5 624.4 163.5C624.6 163.5 625.4 162.5 626.2 161.2C632.3 151.5 648.9 136.3 658.8 131.3C666.4 127.5 673.3 125.3 683.8 123.6C690.8 122.3 709.6 122.6 715.2 123.9C716.4 124.2 718.6 124.7 720.2 125.0C723.2 125.6 726.7 126.6 728.8 127.5C729.3 127.7 731.1 128.4 732.8 129.0C734.4 129.7 736.4 130.6 737.2 131.0C738.1 131.5 740.5 132.8 742.7 134.0C754.6 140.4 769.5 155.2 775.2 166.0C777.5 170.4 778.9 172.5 779.5 172.5C779.7 172.5 780.2 171.8 780.6 170.9C783.2 165.4 796.0 150.6 803.0 144.8C805.1 143.2 806.9 141.6 807.0 141.5C807.5 140.9 815.1 135.9 818.2 134.2C828.6 128.3 835.6 125.9 849.8 123.4C854.0 122.6 874.5 122.6 877.6 123.4C878.8 123.7 881.1 124.2 882.8 124.5C888.7 125.8 895.5 127.8 896.3 128.7C896.5 128.9 897.0 129.0 897.4 129.0C898.2 129.0 902.4 131.1 909.2 135.0C911.2 136.1 915.5 139.0 916.0 139.5C916.1 139.7 917.0 140.3 918.0 141.0C930.4 149.5 944.9 169.1 950.5 185.0C950.8 186.0 951.3 187.2 951.5 187.8C951.7 188.3 952.2 189.8 952.5 191.0C952.9 192.2 953.3 193.9 953.6 194.8C954.4 197.5 955.5 204.1 956.3 210.0C956.9 214.8 957.0 229.2 957.0 295.9L957.0 376.0L938.5 376.0L920.0 376.0L920.0 300.6C920.0 217.4 919.9 213.7 916.9 203.2C910.0 179.1 893.2 162.7 870.1 157.7C864.8 156.5 849.8 156.5 844.8 157.7C842.8 158.2 840.5 158.8 839.5 159.0C822.8 163.0 803.9 177.9 798.0 191.9C797.7 192.5 797.1 194.0 796.5 195.3C795.2 198.2 793.6 203.0 792.9 206.2C790.8 216.5 790.9 212.1 790.7 296.1L790.4 376.0L771.8 375.9L753.2 375.8L753.0 295.2C752.8 242.9 752.5 213.7 752.1 211.8C747.8 186.6 731.8 166.2 711.5 159.8C703.0 157.2 700.3 156.8 691.2 156.8C679.6 156.8 671.7 158.4 662.6 162.6C660.9 163.4 659.4 164.0 659.2 164.0C658.1 164.0 647.4 171.9 643.8 175.4C635.2 183.9 630.9 190.8 627.6 201.8C626.1 206.6 625.6 209.1 624.5 216.8C624.2 219.2 624.0 247.6 624.0 298.2L624.0 376.0L605.5 376.0C591.1 376.0 586.9 375.9 586.7 375.4ZM1324.3 375.7C1324.2 375.5 1324.0 326.8 1324.0 267.4L1324.0 159.5L1298.6 159.4L1273.2 159.2L1273.2 143.0L1273.2 126.8L1298.6 126.6L1324.0 126.5L1324.1 82.1L1324.2 37.8L1342.8 37.8L1361.2 37.8L1361.5 82.0L1361.8 126.2L1390.4 126.4L1419.0 126.5L1419.0 143.0L1419.0 159.5L1390.4 159.6L1361.8 159.8L1361.6 267.9L1361.5 376.0L1343.1 376.0C1333.0 376.0 1324.5 375.9 1324.3 375.7ZM1460.0 251.2L1460.0 126.5L1478.5 126.5L1497.0 126.5L1497.0 156.5C1497.0 173.0 1497.2 186.5 1497.4 186.5C1497.6 186.5 1498.1 185.7 1498.4 184.6C1499.5 181.7 1505.0 170.5 1506.6 168.2C1507.4 167.0 1508.0 165.9 1508.0 165.8C1508.0 164.8 1516.0 155.0 1520.5 150.5C1525.0 146.0 1534.8 138.0 1535.8 138.0C1535.9 138.0 1537.0 137.3 1538.2 136.5C1540.6 134.9 1550.7 129.8 1555.0 128.1C1562.2 125.2 1574.3 123.1 1584.5 122.9L1591.2 122.8L1591.2 141.2L1591.2 159.8L1587.0 159.9C1580.2 160.0 1573.3 161.0 1564.0 163.0C1540.4 168.2 1516.3 192.1 1505.5 221.0C1504.6 223.3 1503.7 225.7 1503.5 226.2C1503.3 226.8 1502.8 228.3 1502.5 229.5C1502.2 230.7 1501.7 232.4 1501.5 233.2C1497.4 248.0 1497.0 254.6 1497.0 320.9L1497.0 376.0L1478.5 376.0L1460.0 376.0L1460.0 251.2ZM1632.0 251.2L1632.0 126.5L1650.5 126.5L1669.0 126.5L1669.0 251.2L1669.0 376.0L1650.5 376.0L1632.0 376.0L1632.0 251.2ZM1704.0 375.7C1704.0 375.4 1715.2 360.5 1771.6 285.2C1786.7 265.1 1799.1 248.3 1799.3 247.9C1799.4 247.4 1796.9 243.6 1792.9 238.2C1789.2 233.3 1781.5 223.0 1775.8 215.4C1765.8 201.9 1757.3 190.5 1734.0 159.2C1727.9 151.0 1719.9 140.4 1716.4 135.7C1712.9 131.0 1710.0 127.0 1710.0 126.8C1710.0 126.6 1720.7 126.5 1733.7 126.5L1757.4 126.5L1759.1 129.1C1760.1 130.6 1761.8 133.0 1762.9 134.5C1763.9 136.0 1768.1 142.1 1772.0 147.9C1776.0 153.8 1782.5 163.4 1786.5 169.2C1804.7 196.0 1809.1 202.4 1814.9 211.0C1818.3 216.1 1821.2 220.3 1821.3 220.4C1821.8 221.0 1824.0 217.9 1834.3 202.5C1840.5 193.3 1846.5 184.4 1847.7 182.8C1848.9 181.1 1855.9 170.6 1863.4 159.5C1870.9 148.4 1878.9 136.4 1881.3 132.9L1885.7 126.5L1909.3 126.5C1929.6 126.5 1933.0 126.6 1933.0 127.2C1933.0 127.6 1932.8 128.1 1932.6 128.2C1932.1 128.5 1931.8 128.9 1908.8 159.6C1877.2 201.9 1859.7 225.4 1851.9 235.8C1847.6 241.6 1843.9 246.7 1843.7 247.1C1843.6 247.5 1844.3 249.0 1845.6 250.5C1846.8 252.0 1860.2 269.9 1875.5 290.2C1890.8 310.6 1911.4 338.1 1921.4 351.3C1931.4 364.6 1939.5 375.5 1939.5 375.7C1939.5 375.9 1928.8 376.0 1915.8 376.0L1892.1 376.0L1886.9 368.4C1884.0 364.2 1879.6 357.8 1877.1 354.1C1874.6 350.5 1870.4 344.5 1867.9 340.9C1865.4 337.2 1861.3 331.3 1858.8 327.8C1856.3 324.2 1851.8 317.6 1848.8 313.2C1842.3 303.8 1836.5 295.5 1831.0 287.5C1828.8 284.3 1825.9 280.2 1824.7 278.4C1823.4 276.5 1822.1 275.0 1821.8 275.0C1821.2 275.0 1820.5 276.0 1814.5 284.8C1812.4 287.8 1809.0 292.6 1807.0 295.5C1805.0 298.4 1801.4 303.6 1799.0 307.0C1796.6 310.4 1793.0 315.6 1791.0 318.5C1789.0 321.4 1785.4 326.4 1783.2 329.8C1780.9 333.1 1777.2 338.3 1775.0 341.5C1772.8 344.7 1769.2 349.8 1767.0 353.0C1761.1 361.6 1759.2 364.2 1754.9 370.4L1750.9 376.0L1727.4 376.0C1714.5 376.0 1704.0 375.9 1704.0 375.7ZM1212.0 230.0C1212.0 228.5 1210.4 221.3 1209.5 218.5C1209.3 217.8 1208.8 216.2 1208.5 215.0C1208.1 213.8 1207.6 212.5 1207.4 212.3C1207.2 212.0 1207.0 211.5 1207.0 211.2C1207.0 209.3 1200.7 197.0 1197.2 191.9C1188.6 179.5 1178.6 170.5 1167.2 165.1C1159.0 161.1 1152.4 159.1 1142.5 157.4C1137.9 156.7 1117.8 156.7 1114.0 157.4C1112.5 157.7 1109.8 158.2 1108.0 158.5C1104.4 159.2 1103.2 159.5 1098.7 161.0C1097.0 161.5 1095.4 162.0 1095.0 162.0C1094.1 162.0 1086.1 165.9 1084.5 167.1C1083.8 167.6 1081.6 169.1 1079.5 170.4C1063.9 180.4 1049.7 202.2 1044.5 224.0C1043.2 229.6 1043.0 230.6 1043.3 231.0C1043.4 231.3 1076.5 231.5 1127.8 231.5L1212.0 231.5L1212.0 230.0ZM483.3 84.7C483.1 84.5 483.0 73.5 483.0 60.2L483.0 36.0L503.1 36.1L523.2 36.2L523.4 59.5C523.5 72.3 523.4 83.3 523.3 83.9L523.0 85.0L503.3 85.0C492.5 85.0 483.5 84.8 483.3 84.7ZM1630.8 84.7C1630.7 84.5 1630.5 73.5 1630.5 60.2L1630.5 36.0L1650.6 36.1L1670.8 36.2L1670.8 60.5L1670.8 84.8L1651.0 84.9C1640.1 85.0 1631.0 84.9 1630.8 84.7Z"/></g>
+        <g id="tz-piezas" fill="#3346FF" stroke-linejoin="round"><polygon points="9,305 33,206 110,166 100,213 67,230 40,335"/><polygon points="110,166 165,221 280,82 334,129 325,176 284,139 168,279 100,213"/><polygon points="334,129 372,110 394,32 426,60 403,137 325,176"/></g>
+        <g id="tz-punta" transform="translate(410 46)"><circle r="31" fill="#3346FF" opacity=".16"/><circle r="17" fill="#3346FF"/><circle r="8" fill="#fff"/></g>
       </svg>
+      <button type="button" id="trazo-control" aria-label="Pausar animación" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button></div>
+      <script>
+      // Portada: trazo -> isotipo -> logo -> el logo viaja a la cabecera y queda ahí. Una sola pasada.
+      // Sin movimiento (o sin JS): logo en la cabecera y gráfico quieto.
+      (function(){
+        const svg = document.getElementById("trazo"), $ = id => document.getElementById("tz-" + id);
+        const FIN = 11.2, poli = [...$("piezas").children], eje = $("eje");
+        // mismos vértices, en el mismo orden, en el trazo y en el isotipo: por eso la transición no salta
+        const trazo = [
+          [[9,305],[33,206],[110,166],[100,213],[67,230],[40,335]],
+          [[110,166],[165,221],[280,82],[334,129],[325,176],[284,139],[168,279],[100,213]],
+          [[334,129],[372,110],[394,32],[426,60],[403,137],[325,176]]];
+        const iso = [
+          [[71,178.5],[76,151.5],[141,130],[162,152],[99,172],[91,199]],
+          [[8.5,79.5],[33,104.5],[156.5,67],[181.5,94],[173.5,120.5],[149,95.5],[25.5,133],[.5,106]],
+          [[20,48],[83,28],[91,1],[111,21.5],[106,48.5],[41,70]]];
+        const GRANDE = {e:1.3, x:240 - 91*1.3, y:180 - 100*1.3};
+        const FINAL = {e:0.48528, x:39.757, y:131.370};
+        const tramo = (t,a,b) => Math.max(0, Math.min(1, (t-a)/(b-a)));
+        const suave = p => p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p+2, 3)/2;
+        const mezcla = (a,b,p) => a + (b-a)*p;
+        const centro = p => [0,1].map(k => p.reduce((a,v) => a+v[k],0)/p.length);
+        const largo = eje.getTotalLength();
+        eje.style.strokeDasharray = largo + " " + (largo + 80);
+        const cabecera = document.querySelector("header .brand svg"), VUELA = 9.4, LLEGA = 10.8, copia = svg.closest(".hero-grid").firstElementChild;
+        const viajero = cabecera.cloneNode(true);
+        viajero.style.cssText = "position:fixed;left:0;top:0;height:auto;fill:#101114;z-index:60;pointer-events:none;transform-origin:0 0;visibility:hidden";
+        document.body.appendChild(viajero);
+        // el logo de la cabecera solo se esconde mientras la animación corre
+        const logoArriba = si => { cabecera.style.visibility = si ? "" : "hidden"; };
+        function vuelo(t){
+          if (t < VUELA || t >= LLEGA) { viajero.style.visibility = "hidden"; copia.style.opacity = ""; return; }
+          const q = tramo(t,VUELA,LLEGA), s = svg.getBoundingClientRect(), h = cabecera.getBoundingClientRect(), u = s.width/500;
+          // con el gráfico al costado: sube, pasa por debajo del menú y entra. Con el gráfico abajo: sube directo y el texto se atenúa.
+          const alLado = s.left >= copia.getBoundingClientRect().right, p = suave(alLado ? tramo(q,.3,1) : q);
+          const desde = s.top+(131.856+7.5)*u, carril = h.top + 52;
+          const x = mezcla(s.left+(40+10)*u,h.left,p);
+          const y = alLado ? mezcla(mezcla(desde,carril,suave(tramo(q,0,.5))),h.top,suave(tramo(q,.6,1))) : mezcla(desde,h.top,p);
+          copia.style.opacity = alLado ? "" : 1 - .88*Math.min(tramo(q,0,.2),1-tramo(q,.8,1));
+          viajero.style.width = h.width + "px"; viajero.style.visibility = "visible";
+          viajero.style.transform = "translate("+x+"px,"+y+"px) scale("+mezcla(400*u,h.width,p)/h.width+")";
+        }
+        // reposo: vuelve el gráfico completo, quieto
+        function reposo(t){
+          const o = tramo(t,10.3,FIN), g = $("piezas");
+          g.removeAttribute("mask"); g.setAttribute("fill","#3346FF"); g.setAttribute("stroke","#3346FF"); g.setAttribute("stroke-width",.8); g.setAttribute("opacity",o);
+          poli.forEach((p,i) => p.setAttribute("points", trazo[i].map(v => v.join(",")).join(" ")));
+          const q = eje.getPointAtLength(largo);
+          $("punta").setAttribute("transform","translate("+q.x+" "+q.y+")"); $("punta").setAttribute("opacity",o);
+          $("fondo").setAttribute("opacity",o); $("letras").setAttribute("opacity",0);
+        }
+        function cuadro(t){
+          vuelo(t);
+          if (t >= VUELA) { reposo(t); return; }
+          $("piezas").setAttribute("opacity",1);
+          const d = tramo(t,0,4.35), dib = mezcla(d, (1-Math.cos(Math.PI*d))/2, .6);
+          const m = suave(tramo(t,4.5,6.3)), s = suave(tramo(t,4.85,6.5)), n = tramo(t,6.5,7), f = suave(tramo(t,8,8.9));
+          const e = mezcla(GRANDE.e,FINAL.e,f), x = mezcla(GRANDE.x,FINAL.x,f), y = mezcla(GRANDE.y,FINAL.y,f);
+          // la línea termina debajo de la punta; al cierre alcanza el extremo
+          eje.style.strokeDashoffset = largo - Math.max(0, largo*dib - 26*(1-tramo(dib,.93,1)));
+          eje.setAttribute("stroke-width", 66*tramo(t,0,.35));
+          const g = $("piezas");
+          if (d < 1) g.setAttribute("mask","url(#tz-mascara)"); else g.removeAttribute("mask");
+          const color = "rgb(" + [[51,16],[70,17],[255,20]].map(c => Math.round(mezcla(c[0],c[1],n))) + ")";
+          g.setAttribute("fill",color); g.setAttribute("stroke",color); g.setAttribute("stroke-width",.8*(1-tramo(t,4.5,4.8)));
+          // el centro de cada pieza viaja primero y la forma cambia después; las laterales se apartan para no chocar
+          poli.forEach((p,i) => {
+            const c = centro(trazo[i]), h = centro(iso[i]), aparte = [1,0,-1][i]*Math.sin(Math.PI*m);
+            const cx = mezcla(c[0],h[0]*e+x,m) - aparte*14, cy = mezcla(c[1],h[1]*e+y,m) + aparte*(i ? 34 : 24);
+            p.setAttribute("points", trazo[i].map((v,j) => (cx+mezcla(v[0]-c[0],(iso[i][j][0]-h[0])*e,s)).toFixed(2)+","+(cy+mezcla(v[1]-c[1],(iso[i][j][1]-h[1])*e,s)).toFixed(2)).join(" "));
+          });
+          const q = eje.getPointAtLength(largo*dib);
+          $("punta").setAttribute("transform","translate("+q.x+" "+q.y+")");
+          $("punta").setAttribute("opacity",Math.min(tramo(t,0,.25),1-tramo(t,4.3,4.5)));
+          $("fondo").setAttribute("opacity",Math.min(tramo(t,0,.4),1-tramo(t,4.7,6.3)));
+          const borde = f < 1 ? x + 181.5*e + 2 : 0;
+          $("ventana").setAttribute("x",borde); $("ventana").setAttribute("width",480-borde);
+          $("letras").setAttribute("opacity",tramo(t,8.1,8.8));
+        }
+        const boton = document.getElementById("trazo-control"), icono = boton.querySelector("path");
+        const quieto = matchMedia("(prefers-reduced-motion:reduce)").matches || !("IntersectionObserver" in window);
+        const ICONOS = {Pausar:"M9 6v12M15 6v12", Reanudar:"M8 5.5v13l10-6.5z", Repetir:"M5 12a7 7 0 1 0 2.2-5.1L5 9M5 4.5V9h4.5"};
+        let t = quieto ? FIN : 0, antes = 0, corre = false, pausa = false, id = 0;
+        const estado = () => {
+          const n = t >= FIN ? "Repetir" : pausa ? "Reanudar" : "Pausar";
+          boton.setAttribute("aria-label", n + " animación"); boton.title = n; icono.setAttribute("d", ICONOS[n]);
+        };
+        const paso = ahora => {
+          t = Math.min(FIN, t + (antes ? Math.min(.1,(ahora-antes)/1000) : 0) * (t < 4.35 ? 1.25 : 1)); /* el trazo aparece en 3,5 s */ antes = ahora; cuadro(t); logoArriba(t >= LLEGA);
+          if (t < FIN) id = requestAnimationFrame(paso); else { corre = false; logoArriba(true); estado(); }
+        };
+        const arrancar = () => { if (corre) return; corre = true; antes = 0; id = requestAnimationFrame(paso); };
+        boton.addEventListener("click", () => {
+          if (t >= FIN) { t = 0; pausa = false; cuadro(0); arrancar(); }
+          else if (pausa) { pausa = false; arrancar(); }
+          else { pausa = true; corre = false; cancelAnimationFrame(id); logoArriba(t < VUELA || t >= LLEGA); }
+          estado();
+        });
+        cuadro(t); estado(); boton.hidden = false;
+        if (quieto) return;
+        const c = svg.getBoundingClientRect(); if (scrollY < 20 && c.top + c.height*.4 < innerHeight) logoArriba(false);
+        let empezo = false;
+        const ver = new IntersectionObserver(es => {
+          const e = es[es.length-1];
+          if (!empezo && e.intersectionRatio >= .4) { empezo = true; if (!pausa) arrancar(); }
+          else if (e.intersectionRatio === 0 && !e.isIntersecting) { // si la persona sigue bajando, el logo queda arriba y la animación termina
+            if (corre) { cancelAnimationFrame(id); corre = false; t = FIN; cuadro(t); estado(); }
+            logoArriba(true);
+          }
+        }, {threshold:[0,.4]});
+        ver.observe(svg);
+      })();
+      </script>
     </div>
     <div class="facts rv">
-      <div class="fact"><b>+12 años</b><span>en marketing digital, performance y growth</span></div>
-      <div class="fact"><b>LATAM · EU · USA</b><span>mercados en los que operamos</span></div>
-      <div class="fact"><b>Visión integral</b><span>adquisición, conversión, medición y optimización</span></div>
+      <div class="fact"><b>12 años</b><span>de experiencia en estrategia, performance y growth</span></div>
+      <div class="fact"><b>USD 300.000 por mes</b><span>en cada una de tres cuentas publicitarias, en distintos períodos</span></div>
+      <div class="fact"><b>14 países</b><span>con campañas gestionadas</span></div>
+    </div>
+    <p class="facts-note">Trayectoria profesional de nuestro fundador.</p>
+  </div>
+</section>
+
+<section id="problemas" style="padding-top:56px">
+  <div class="wrap">
+    <div class="label rv">El desafío</div>
+    <h2 class="rv" style="margin-top:22px;max-width:760px">¿Te pasa algo de esto?</h2>
+    <div class="probs">
+      <div class="prob rv"><h3>«Meta y Google suman más ventas que mi tienda»</h3><p>Las dos plataformas pueden atribuirse la misma compra. Partimos de tus pedidos reales para saber qué ventas trajo la pauta.</p></div>
+      <div class="prob rv"><h3>«Me llegan consultas, pero no cierran»</h3><p>Seguimos cada consulta hasta la venta para identificar qué campañas traen clientes y dónde se frena el resto.</p></div>
+      <div class="prob rv"><h3>«Vendo más y me queda menos»</h3><p>Revisamos margen, envío y pauta para decidir qué productos conviene impulsar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="resultados">
+  <div class="wrap">
+    <div class="label rv">Resultados</div>
+    <h2 class="rv" style="margin-top:22px;max-width:820px">Resultados medidos en ventas reales</h2>
+    <div class="cases">
+      <article class="case rv">
+        <div><small>Vitahub · Ecommerce, México</small><div class="big">+123%</div><h3>en ventas desde pauta, con 15% más de inversión</h3></div>
+        <div><p class="did">Priorizamos productos por rotación y margen en el catálogo. Probamos videos y promociones.</p><ul class="kpis"><li>Ventas desde pauta<b>143 → 319</b></li><li>Costo por venta<b>MXN 598 → 307</b></li><li>Órdenes totales de la tienda<b>215 → 410</b></li></ul><p class="foot-n">Octubre de 2024 contra abril de 2025.</p></div>
+      </article>
+      <article class="case rv">
+        <div><small>Fintech de préstamos · República Dominicana</small><div class="big">−43%</div><h3>en costo por cliente aprobado</h3></div>
+        <div><p class="did">Validamos las conversiones y cruzamos solicitudes, aprobaciones y ventas para ajustar la pauta.</p><ul class="kpis"><li>Costo por cliente aprobado<b>USD 2,14 → 1,22</b></li><li>Costo por venta<b>USD 4,00 → 2,37</b></li><li>Aprobados por mes desde Google Ads<b>553 → 1.490</b></li></ul></div>
+      </article>
     </div>
   </div>
 </section>
 
 <div class="clients" id="trayectoria" aria-label="Trayectoria">
   <div class="label">Trayectoria</div>
-  <p class="clients-sub">Más de 12 años gestionando estrategias digitales para marcas como estas, en LATAM, Europa y USA.</p>
+  <p class="clients-sub">Marcas que gestionó nuestro fundador en agencias y equipos internos, antes de Simetrix.</p>
   <div class="track">
     <span>Banco Hipotecario</span><span><i>/</i></span><span>Black&amp;Decker</span><span><i>/</i></span><span>Remington</span><span><i>/</i></span><span>Grupo Newsan</span><span><i>/</i></span><span>Auna Salud</span><span><i>/</i></span><span>Aprende Institute</span><span><i>/</i></span><span>Solventa Fintech</span><span><i>/</i></span><span>Leone Loray</span><span><i>/</i></span><span>Vitahub</span><span><i>/</i></span><span>Pura Intimates</span><span><i>/</i></span><span>TrueLover</span><span><i>/</i></span><span>OLX Autos</span><span><i>/</i></span>
     <span aria-hidden="true">Banco Hipotecario</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Black&amp;Decker</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Remington</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Grupo Newsan</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Auna Salud</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Aprende Institute</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Solventa Fintech</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Leone Loray</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Vitahub</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">Pura Intimates</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">TrueLover</span><span aria-hidden="true"><i>/</i></span><span aria-hidden="true">OLX Autos</span><span aria-hidden="true"><i>/</i></span>
   </div>
 </div>
 
-<section id="nosotros">
-  <div class="wrap">
-    <div class="label rv">Sobre nosotros</div>
-    <div class="about-grid">
-      <h2 class="rv">Ayudamos a marcas a vender más <span>y mejor.</span></h2>
-      <div class="about-text rv">
-        <p>Somos un <strong>estudio de growth marketing</strong>: estrategia, performance, social media, creatividad y análisis de datos trabajando como un solo sistema, desde que el cliente te descubre hasta que vuelve a comprar.</p>
-        <p>Nuestro enfoque es estratégico, medible y ejecutado con calidad premium. El diferencial es la excelencia: <strong>cada estrategia la ejecutan especialistas con más de 12 años de experiencia</strong> en LATAM, Europa y USA.</p>
-      </div>
-    </div>
-    <div class="pillars">
-      <div class="pillar rv"><div class="n">01</div><h3>Estrategia a medida</h3><p>Nada de plantillas: cada plan parte de tu negocio, tu margen y tu competencia.</p></div>
-      <div class="pillar rv"><div class="n">02</div><h3>Resultados medibles</h3><p>Objetivos claros, tracking bien implementado y decisiones basadas en datos.</p></div>
-      <div class="pillar rv"><div class="n">03</div><h3>Equipo senior</h3><p>Trabajás directo con especialistas, no con intermediarios.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="dark" id="servicios">
+<section class="lite" id="servicios">
   <div class="wrap">
     <div class="svc-head">
       <div>
         <div class="label rv">Servicios</div>
-        <h2 class="rv" style="margin-top:22px">Un solo equipo,<br>todo el ciclo del cliente.</h2>
+        <h2 class="rv" style="margin-top:22px;max-width:720px">Cómo trabajamos para que vendas más</h2>
       </div>
-      <p class="rv">Soluciones integrales para potenciar tu presencia digital y maximizar el retorno de cada peso invertido.</p>
     </div>
     <div class="svc-list">
-      <div class="svc rv"><div class="num">01</div><h3>Estrategia &amp; Growth</h3><div><p>Definimos el plan de crecimiento: objetivos, funnel, mix de canales y presupuesto, con testing continuo para escalar lo que funciona.</p><div class="tags"><span>Plan de medios</span><span>Funnel &amp; customer journey</span><span>CRO</span><span>Retención &amp; recompra</span><span>Testing A/B</span></div></div></div>
-      <div class="svc rv"><div class="num">02</div><h3>Paid Media</h3><div><p>Campañas optimizadas para maximizar el retorno de inversión y llegar a tu audiencia ideal.</p><div class="tags"><span>Google Ads</span><span>Meta Ads</span><span>TikTok Ads</span><span>LinkedIn &amp; X Ads</span><span>Programmatic</span><span>Afiliados</span></div></div></div>
-      <div class="svc rv"><div class="num">03</div><h3>Social Media &amp; Contenido</h3><div><p>Estrategias de contenido que conectan con tu audiencia y fortalecen tu marca en redes.</p><div class="tags"><span>Gestión de redes</span><span>Creación de contenido</span><span>Community management</span></div></div></div>
-      <div class="svc rv"><div class="num">04</div><h3>Diseño &amp; Creatividad</h3><div><p>Piezas visuales que transmiten la esencia de tu marca y frenan el scroll.</p><div class="tags"><span>Diseño gráfico</span><span>Identidad visual</span><span>Producción audiovisual</span></div></div></div>
-      <div class="svc rv"><div class="num">05</div><h3>Análisis &amp; Reporting</h3><div><p>Medimos y analizamos el rendimiento de cada acción para optimizar y decidir con datos.</p><div class="tags"><span>Análisis de métricas</span><span>Dashboards a medida</span><span>Atribución</span></div></div></div>
+      <div class="svc rv"><h3>Estrategia</h3><div><p>Objetivos, prioridades y plan de inversión para cada etapa de tu negocio.</p></div></div>
+      <div class="svc rv"><h3>Campañas</h3><div><p>Armado, gestión y optimización en Google, Meta, TikTok y LinkedIn Ads.</p></div></div>
+      <div class="svc rv"><h3>Creatividad</h3><div><p>Mensajes, ideas y pruebas de anuncios para encontrar lo que vende.</p></div></div>
+      <div class="svc rv"><h3>Conversión</h3><div><p>Mejoras en tu sitio, formularios y WhatsApp para vender más.</p></div></div>
+      <div class="svc rv"><h3>Datos</h3><div><p>Medición y tableros claros para decidir con respaldo.</p></div></div>
     </div>
+    <p class="svc-note">El diseño y la producción de piezas se cotizan aparte.</p>
   </div>
 </section>
 
-<section id="proceso">
+<section id="proceso" style="padding-top:0">
   <div class="wrap">
     <div class="label rv">Proceso</div>
-    <h2 class="rv" style="margin-top:22px;max-width:760px">Metodología simple. Ejecución obsesiva.</h2>
+    <h2 class="rv" style="margin-top:22px;max-width:860px">Cómo decidimos dónde invertir y qué mejorar</h2>
     <div class="steps">
-      <div class="step rv"><div class="bar"><i style="width:20%"></i></div><h3>Diagnóstico</h3><p>Análisis profundo de tu negocio y tu competencia.</p></div>
-      <div class="step rv"><div class="bar"><i style="width:40%"></i></div><h3>Planificación</h3><p>Diseño de una estrategia personalizada.</p></div>
-      <div class="step rv"><div class="bar"><i style="width:60%"></i></div><h3>Lanzamiento</h3><p>Implementación de las acciones estratégicas.</p></div>
-      <div class="step rv"><div class="bar"><i style="width:80%"></i></div><h3>Optimización</h3><p>Mejora continua basada en resultados.</p></div>
-      <div class="step rv"><div class="bar"><i style="width:100%"></i></div><h3>Reportes</h3><p>Análisis claro de lo que funcionó y lo que sigue.</p></div>
+      <div class="step rv"><div class="bar"><i style="width:20%"></i></div><h3>Entender</h3><p>Tu negocio, tus números y tu punto de partida.</p><p class="get">Recibís: diagnóstico</p></div>
+      <div class="step rv"><div class="bar"><i style="width:40%"></i></div><h3>Definir</h3><p>Objetivos, prioridades e indicadores.</p><p class="get">Recibís: plan de acción</p></div>
+      <div class="step rv"><div class="bar"><i style="width:60%"></i></div><h3>Ejecutar</h3><p>Campañas, mensajes y medición en marcha.</p><p class="get">Recibís: campañas activas</p></div>
+      <div class="step rv"><div class="bar"><i style="width:80%"></i></div><h3>Optimizar</h3><p>Qué funciona, qué se ajusta y qué se prueba.</p><p class="get">Recibís: informe de mejoras</p></div>
+      <div class="step rv"><div class="bar"><i style="width:100%"></i></div><h3>Escalar</h3><p>Cuándo conviene aumentar la inversión.</p><p class="get">Recibís: plan de crecimiento</p></div>
     </div>
   </div>
 </section>
@@ -414,20 +626,45 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
 <div class="wrap">
   <div class="band rv">
     <svg class="bg" viewBox="0 0 182 200" aria-hidden="true"><use href="#mark"/></svg>
-    <div>
-      <h2>¿Necesitás una solución a medida?</h2>
-      <p>Contanos tus objetivos y armamos una estrategia pensada para tu negocio.</p>
-    </div>
-    <a href="#contacto" class="btn">Solicitar consulta <svg><use href="#arrow"/></svg></a>
+    <h2>Entender antes de ejecutar. <br>Medir para decidir. <br>Optimizar para crecer.</h2>
+    <a href="#contacto" class="btn">Hablemos <svg><use href="#arrow"/></svg></a>
   </div>
 </div>
 
-<section id="contacto">
+<section id="planes">
+  <div class="wrap">
+    <div class="label rv">Planes</div>
+    <h2 class="rv" style="margin-top:22px;max-width:820px">Elegí según lo que tu negocio necesita hoy</h2>
+    <div class="plans">
+      <div class="plan"><div class="pn">Essential</div><h3>Delegá tu pauta</h3><p>Gestionamos tus campañas y medimos cuánto cuesta cada resultado.</p><ul><li>1 plataforma</li><li>Plan de medios</li><li>Medición básica</li><li>Informe mensual</li><li>Reunión mensual</li></ul><a href="#contacto" class="btn">Consultar por Essential</a></div>
+      <div class="plan top"><div class="pn">Performance<i>Recomendado</i></div><h3>Vendé más con tu inversión</h3><p>Cruzamos campañas con ventas reales para decidir dónde invertir.</p><ul><li>2 plataformas</li><li>Medios y pruebas de anuncios</li><li>Análisis de abandonos</li><li>Tablero de ventas por canal</li><li>Reunión quincenal</li></ul><a href="#contacto" class="btn">Consultar por Performance</a></div>
+      <div class="plan"><div class="pn">Growth</div><h3>Sumá un socio estratégico</h3><p>Priorizamos con tu equipo qué probar para vender más y generar recompra.</p><ul><li>3 plataformas</li><li>Plan de crecimiento</li><li>Tests de conversión</li><li>Tablero de ventas y recompra</li><li>Reunión semanal</li></ul><a href="#contacto" class="btn">Consultar por Growth</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas" style="padding-top:0">
+  <div class="wrap">
+    <div class="label rv">Preguntas frecuentes</div>
+    <div class="faq-grid">
+      <h2 class="rv">Lo que conviene saber antes de empezar</h2>
+      <div class="faq">
+        <details><summary>¿Cuándo veo resultados?</summary><p>Medimos y ajustamos desde que las campañas están activas. Para ver un impacto claro en tus ventas, sugerimos un plazo de 90 días.</p></details>
+        <details><summary>¿Garantizan ventas?</summary><p>Garantizamos el trabajo acordado. Las ventas también dependen de precio, stock y atención.</p></details>
+        <details><summary>¿Qué necesitan de mí?</summary><p>Accesos, información comercial y una persona que apruebe las decisiones.</p></details>
+        <details><summary>¿De quién son las cuentas y los datos?</summary><p>Las cuentas publicitarias, los datos y los tableros son siempre tuyos.</p></details>
+        <details><summary>¿Puedo cambiar de plan?</summary><p>Sí. Lo revisamos juntos cada tres meses, según tus objetivos y el alcance que necesitás.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="background:var(--paper-2)">
   <div class="wrap">
     <div class="label rv">Contacto</div>
     <div class="contact-grid">
       <div class="rv">
-        <h2>Hablemos de tu próxima etapa de crecimiento.</h2>
+        <h2>¿Qué querés mejorar en tus ventas?</h2>
         <div class="contact-info">
           <div class="ci"><small>WhatsApp</small><a href="https://wa.link/ka988w" target="_blank" rel="noopener" data-wa>Escribinos</a></div>
           <div class="ci"><small>Email</small><a href="mailto:hola@simetrix.com.ar" data-email>hola@simetrix.com.ar</a></div>
@@ -435,14 +672,20 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
         </div>
       </div>
       <form class="rv" id="form" novalidate>
-        <div class="f"><label for="n">Nombre</label><input id="n" name="nombre" required autocomplete="name"></div>
-        <div class="f"><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
-        <div class="f"><label for="c">Empresa</label><input id="c" name="empresa" autocomplete="organization"></div>
-        <div class="f"><label for="s">Me interesa</label><select id="s" name="servicio"><option>Estrategia &amp; Growth</option><option>Paid Media</option><option>Social Media &amp; Contenido</option><option>Diseño &amp; Creatividad</option><option>Análisis &amp; Reporting</option><option>Estrategia integral</option></select></div>
-        <div class="f full"><label for="m">Contanos sobre tu proyecto</label><textarea id="m" name="mensaje"></textarea></div>
-        <button class="btn btn-primary" type="submit">Enviar por WhatsApp <svg><use href="#arrow"/></svg></button>
-        <p class="note">Se abre WhatsApp con tu mensaje listo para enviar.</p>
+        <div class="f"><label for="n">Nombre</label><input id="n" name="nombre" required autocomplete="name"><span class="err">Completá tu nombre.</span></div>
+        <div class="f"><label for="w">WhatsApp</label><input id="w" name="whatsapp" type="tel" required autocomplete="tel" placeholder="Con código de país o de área"><span class="err">Completá un número válido.</span></div>
+        <div class="f"><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"><span class="err">Revisá el email.</span></div>
+        <div class="f"><label for="c">Web o Instagram de tu marca</label><input id="c" name="marca" required><span class="err">Dejanos tu web o Instagram.</span></div>
+        <div class="f full"><label for="o">¿Qué querés mejorar primero?</label><select id="o" name="objetivo" required><option value="">Elegí una opción</option><option>Vender más con la inversión actual</option><option>Bajar el costo por venta o por cliente</option><option>Conseguir consultas que terminen en ventas</option><option>Medir bien qué ventas trae la pauta</option><option>Empezar a invertir en publicidad</option><option>Otro</option></select><span class="err">Elegí una opción.</span></div>
+        <div class="f full"><label for="i">¿Cuánto invertís por mes en pauta? <span>(opcional)</span></label><select id="i" name="inversion"><option value="">Elegí una opción</option><option>Todavía no invierto</option><option>Hasta USD 5.000</option><option>De USD 5.001 a 10.000</option><option>De USD 10.001 a 15.000</option><option>Más de USD 15.000</option><option>Prefiero hablarlo</option></select></div>
+        <div class="f full"><label for="m">¿Querés contarnos algo más? <span>(opcional)</span></label><textarea id="m" name="mensaje" placeholder="Por ejemplo: vendemos por Tiendanube y usamos solo Meta"></textarea></div>
+        <label class="hp" aria-hidden="true">No completar<input name="_honey" tabindex="-1" autocomplete="off"></label>
+        <button class="btn btn-primary" type="submit"><span>Enviar consulta</span> <svg><use href="#arrow"/></svg></button>
       </form>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3></h3><p></p>
+        <a class="btn btn-primary" target="_blank" rel="noopener"><span></span> <svg><use href="#arrow"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
@@ -452,13 +695,13 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   <div class="wrap">
     <div class="foot">
       <div>
-        <a href="#inicio" class="brand"><svg viewBox="0 0 182 200" aria-hidden="true"><use href="#mark"/></svg>Simetrix</a>
-        <p>Estudio de growth marketing: estrategia, performance, social media, creatividad y datos como un solo sistema.</p>
+        <a href="#inicio" class="brand" aria-label="Simetrix, inicio"><svg viewBox="0 0 1940 467" aria-hidden="true"><use href="#logo"/></svg></a>
+        <p>Estudio de growth marketing. Entendemos negocios. Impulsamos crecimiento.</p>
       </div>
       <ul>
-        <li><a href="#nosotros">Nosotros</a></li><li><a href="#proceso">Proceso</a></li>
-        <li><a href="#servicios">Servicios</a></li><li><a href="#trayectoria">Trayectoria</a></li>
-        <li><a href="#contacto">Contacto</a></li><li><a href="https://wa.link/ka988w" target="_blank" rel="noopener" data-wa>WhatsApp</a></li>
+        <li><a href="#resultados">Resultados</a></li><li><a href="https://www.instagram.com/simetrix.ok/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#servicios">Servicios</a></li><li><a href="https://www.linkedin.com/company/simetrix-hub" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#planes">Planes</a></li><li><a href="https://wa.link/ka988w" target="_blank" rel="noopener" data-wa>WhatsApp</a></li>
       </ul>
     </div>
     <div class="legal"><span>© <span id="y">2026</span> Simetrix. Todos los derechos reservados.</span><span>Buenos Aires · Argentina</span></div>
@@ -474,7 +717,9 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
 const CONFIG = {
   whatsapp: "5491154789155",               // número con código de país, sin + ni espacios. Ej: "5491112345678". Si queda vacío se usa el link de abajo.
   whatsappLink: "https://wa.link/ka988w",
-  email: "hola@simetrix.com.ar"
+  email: "hola@simetrix.com.ar",
+  envio: "",                               // dirección del servicio que recibe el formulario. Vacío: la consulta sale por WhatsApp.
+  gtm: ""                                  // ID de Google Tag Manager. Ej: "GTM-XXXXXXX"
 };
 // =====================================================
 (function(){
@@ -482,10 +727,25 @@ const CONFIG = {
   document.querySelectorAll("[data-wa]").forEach(a => a.href = waBase);
   document.querySelectorAll("[data-email]").forEach(a => { a.href = "mailto:" + CONFIG.email; a.textContent = CONFIG.email; });
   document.getElementById("y").textContent = new Date().getFullYear();
-  if (!CONFIG.whatsapp) {
-    document.querySelector("#form button").firstChild.textContent = "Enviar consulta ";
-    document.querySelector("#form .note").textContent = "Se abre tu correo con el mensaje listo para enviar.";
+  window.dataLayer = window.dataLayer || [];
+  if (CONFIG.gtm) {
+    dataLayer.push({"gtm.start": Date.now(), event: "gtm.js"});
+    const s = document.createElement("script"); s.async = true;
+    s.src = "https://www.googletagmanager.com/gtm.js?id=" + CONFIG.gtm; document.head.appendChild(s);
   }
+  document.querySelectorAll("[data-wa]").forEach(a => a.addEventListener("click", () => dataLayer.push({event: "clic_whatsapp"})));
+
+  // origen de la visita: se guarda al entrar y viaja con la consulta
+  let origen = {};
+  try { origen = JSON.parse(sessionStorage.getItem("origen") || "{}"); } catch (_) {}
+  const qs = new URLSearchParams(location.search), nuevo = {};
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid"].forEach(k => { if (qs.get(k)) nuevo[k] = qs.get(k); });
+  if (Object.keys(nuevo).length) origen = nuevo;
+  else if (!Object.keys(origen).length && document.referrer) { try { origen = {referente: new URL(document.referrer).hostname}; } catch (_) {} }
+  try { sessionStorage.setItem("origen", JSON.stringify(origen)); } catch (_) {}
+
+  // el botón flotante se esconde sobre el formulario para no tapar campos
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => document.querySelector(".wa").classList.toggle("off", es[0].isIntersecting)).observe(document.getElementById("contacto"));
 
   const header = document.querySelector("header");
   const onScroll = () => header.classList.toggle("scrolled", scrollY > 20);
@@ -528,7 +788,7 @@ const CONFIG = {
 
   // cifras: "+10" cuenta de 0 a 10
   const countUp = root => root.querySelectorAll(".fact b").forEach(b => {
-    const m = b.textContent.match(/^(\D*)(\d+)(.*)$/); if (!m) return;
+    const m = b.textContent.match(/^()(\d+)( .*)$/); if (!m) return;
     const end = +m[2], t0 = performance.now(), d = 1100;
     const tick = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3);
       b.textContent = m[1] + Math.round(end * e) + m[3]; if (p < 1) requestAnimationFrame(tick); };
@@ -542,21 +802,51 @@ const CONFIG = {
   const proxy = new Map();
   document.querySelectorAll(".rv").forEach(el => {
     if (!io) { el.classList.add("in"); return; }
-    if (el.matches("h2.rv,.pillar.rv,.band.rv")) {
+    if (el.matches("h2.rv,.band.rv")) {
       const p = el.parentElement;
       if (!proxy.has(p)) { proxy.set(p, []); io.observe(p); }
       proxy.get(p).push(el);
     } else io.observe(el);
   });
 
-  document.getElementById("form").addEventListener("submit", e => {
+  const form = document.getElementById("form"), done = document.getElementById("done");
+  const valido = el => {
+    const v = el.value.trim();
+    const ok = !el.required || (v && el.checkValidity() && (el.type !== "tel" || v.replace(/\D/g, "").length >= 8));
+    el.closest(".f").classList.toggle("bad", !ok); el.setAttribute("aria-invalid", !ok);
+    return ok;
+  };
+  const campos = [...form.querySelectorAll(".f input,.f select")];
+  campos.forEach(el => el.addEventListener("change", () => valido(el)));
+
+  const cerrar = (titulo, texto, boton, link) => {
+    done.querySelector("h3").textContent = titulo; done.querySelector("p").textContent = texto;
+    done.querySelector("a span").textContent = boton; done.querySelector("a").href = link;
+    form.hidden = true; done.hidden = false; done.focus({preventScroll: true});
+    done.scrollIntoView({block: "center"});
+  };
+
+  form.addEventListener("submit", async e => {
     e.preventDefault();
-    const f = e.target, n = f.nombre.value.trim(), em = f.email.value.trim();
-    if (!n || !em || !f.email.checkValidity()) { (n ? f.email : f.nombre).focus(); f.reportValidity && f.reportValidity(); return; }
-    const txt = `Hola Simetrix! Soy ${n}${f.empresa.value ? " de " + f.empresa.value.trim() : ""}.\nMe interesa: ${f.servicio.value}.\n${f.mensaje.value.trim()}\nMi email: ${em}`;
-    const url = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`
-                                : `mailto:${CONFIG.email}?subject=${encodeURIComponent("Consulta desde la web - " + n)}&body=${encodeURIComponent(txt)}`;
-    window.open(url, "_blank");
+    if (form._honey.value) return;
+    const mal = campos.filter(el => !valido(el));
+    if (mal.length) { mal[0].focus(); return; }
+    const d = {}; ["nombre","whatsapp","email","marca","objetivo","inversion","mensaje"].forEach(k => d[k] = form[k].value.trim());
+    const txt = `Hola, Simetrix. Soy ${d.nombre}, de ${d.marca}.\nQuiero: ${d.objetivo}.` + (d.inversion ? `\nInversión mensual en pauta: ${d.inversion}.` : "") + (d.mensaje ? `\n${d.mensaje}` : "") + `\nMi email: ${d.email}`;
+    const wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+    if (!CONFIG.envio) { cerrar("Falta un paso", "Tu consulta está lista. Mandala por WhatsApp y te respondemos por ahí.", "Enviar por WhatsApp", wa); return; }
+    const btn = form.querySelector("button"), t = btn.querySelector("span");
+    btn.disabled = true; t.textContent = "Enviando…";
+    try {
+      const r = await fetch(CONFIG.envio, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({...d, ...origen, _subject: "Consulta web: " + d.marca})});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) === "false") throw 0;
+      dataLayer.push({event: "consulta_enviada", objetivo: d.objetivo, inversion: d.inversion});
+      cerrar("Recibimos tu consulta", "Te vamos a escribir por WhatsApp o email. Si preferís, seguí la conversación ahora.", "Seguir por WhatsApp", `https://wa.me/${CONFIG.whatsapp}`);
+    } catch (_) {
+      cerrar("No pudimos enviarla", "Tu consulta sigue lista. Mandala por WhatsApp y te respondemos por ahí.", "Enviar por WhatsApp", wa);
+    }
+    btn.disabled = false; t.textContent = "Enviar consulta";
   });
 })();
 </script>
