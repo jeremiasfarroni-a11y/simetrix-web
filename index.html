@@ -729,7 +729,8 @@ const CONFIG = {
   whatsapp: "5491154789155",               // número con código de país, sin + ni espacios. Ej: "5491112345678". Si queda vacío se usa el link de abajo.
   whatsappLink: "https://wa.link/ka988w",
   email: "hola@simetrix.com.ar",
-  envio: "",                               // dirección del servicio que recibe el formulario. Vacío: la consulta sale por WhatsApp.
+  // recibe el formulario (Apps Script de la planilla «Consultas web»). Vacío: la consulta sale por WhatsApp.
+  envio: "https://script.google.com/macros/s/AKfycbw3kpJfhr-ponje4ljRRMi1N3bvcX5xFfOQm0HPNywqSYBiKGFwqrgPFqLoj2hdr_9K/exec",
   gtm: ""                                  // ID de Google Tag Manager. Ej: "GTM-XXXXXXX"
 };
 // =====================================================
@@ -820,7 +821,7 @@ const CONFIG = {
     } else io.observe(el);
   });
 
-  const form = document.getElementById("form"), done = document.getElementById("done");
+  const inicio = performance.now(), form = document.getElementById("form"), done = document.getElementById("done");
   const valido = el => {
     const v = el.value.trim();
     const ok = !el.required || (v && el.checkValidity() && (el.type !== "tel" || v.replace(/\D/g, "").length >= 8));
@@ -839,7 +840,6 @@ const CONFIG = {
 
   form.addEventListener("submit", async e => {
     e.preventDefault();
-    if (form._honey.value) return;
     const mal = campos.filter(el => !valido(el));
     if (mal.length) { mal[0].focus(); return; }
     const d = {}; ["nombre","whatsapp","email","marca","objetivo","inversion","mensaje"].forEach(k => d[k] = form[k].value.trim());
@@ -849,7 +849,7 @@ const CONFIG = {
     const btn = form.querySelector("button"), t = btn.querySelector("span");
     btn.disabled = true; t.textContent = "Enviando…";
     try {
-      const r = await fetch(CONFIG.envio, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({...d, ...origen, _subject: "Consulta web: " + d.marca})});
+      const r = await fetch(CONFIG.envio, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, signal: AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined, body: JSON.stringify({...d, ...origen, trampa: form._honey.value, segundos: Math.round((performance.now() - inicio) / 1000)})});
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) === "false") throw 0;
       dataLayer.push({event: "consulta_enviada", objetivo: d.objetivo, inversion: d.inversion});
