@@ -178,6 +178,47 @@ form .note{grid-column:1/-1;font-size:13px;color:var(--muted);text-align:center}
 /* problemas */
 .probs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
 .prob{background:var(--paper-2);border-radius:var(--r);padding:30px 28px 32px}
+.d-card{display:flex;flex-direction:column;align-items:flex-start}
+.d-card .d-btn{margin:auto 0 -14px}
+.d-sint{width:100%;margin-top:14px;font-size:15px;line-height:1.35}.d-sint[hidden]{display:none}
+.d-sint small{font-size:13px;color:var(--muted)}
+.d-sint b{font-family:var(--num);font-weight:700;font-variant-numeric:tabular-nums}
+.d-s{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:baseline;margin-top:7px}
+.d-s b{font-size:18px;line-height:1.2}
+.d-s i{grid-column:1/-1;height:7px;border-radius:4px;background:var(--accent)}.d-s i.t{background:var(--ink)}
+.d-s2{margin:10px 0 2px}.d-s2 b{font-size:22px;line-height:1.1;color:var(--accent)}
+#demo[hidden]{display:none}
+#demo:focus{outline:none}#demo:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.demo{grid-column:1/-1;scroll-margin:90px 0 16px;border:10px solid var(--paper-2);background:var(--paper);border-radius:var(--r);padding:14px 24px 20px;min-width:0;font-size:15px;line-height:1.45}
+.demo b{font-family:var(--num);font-weight:700;font-variant-numeric:tabular-nums}
+.d-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px}
+.d-tag{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 11px;color:var(--muted)}
+.d-btn{font:inherit;color:var(--accent);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.d-campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 14px;padding:8px 0 6px;align-items:start}
+.d-f{display:grid;gap:5px}.d-f label{font-size:13px}
+.d-f input{font:inherit;font-size:16px;width:100%;border:1.5px solid #85868A;border-radius:10px;padding:10px 12px;background:#fff;color:var(--ink)}
+.d-f input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.d-f input[aria-invalid=true]{border-color:#B3261E}
+.d-e{font-size:13px;color:#B3261E}.d-e:empty{display:none}
+.d-campos p{grid-column:1/-1;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 14px}
+.d-fila{margin-top:12px}
+.d-cab{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.d-cab b{font-size:22px;line-height:1.2}
+.d-barra{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--paper-2);margin-top:5px}
+.d-barra i{display:block;height:100%;transition:width .35s ease}
+.d-barra .m{background:var(--accent)}.d-barra .g{background:var(--accent-2)}.d-barra .t{background:var(--ink)}
+.d-barra .x{background:repeating-linear-gradient(135deg,var(--accent) 0 2px,transparent 2px 7px)}
+.d-ley{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:13px;color:var(--muted);margin-top:5px}
+.d-ley>span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;background:var(--accent)}.d-ley>.g::before{background:var(--accent-2)}
+.d-res{display:flex;gap:20px;align-items:flex-start;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.d-res>b{font-size:clamp(28px,3vw,40px);line-height:1.05;color:var(--accent);white-space:nowrap}
+.d-res strong,.d-pie strong{font-weight:400;color:var(--ink)}
+.demo .d-res p{font-size:15px;margin-top:3px;color:var(--muted)}
+.demo .d-pie{font-size:14px;color:var(--muted);margin-top:10px}
+.d-btn{scroll-margin:100px 0 24px}
+.d-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (min-width:961px){#demo{grid-row:2}}
+@media (max-width:560px){.demo{border-width:8px;padding:6px 14px 16px}.d-campos{grid-template-columns:minmax(0,1fr);gap:10px}.d-res{flex-direction:column;gap:6px}}
+.case .case-n{font-size:14px;line-height:1.4;margin-top:8px;color:#B5B7BD}
 .prob h3{font-size:clamp(23px,2.1vw,28px);line-height:1.18;text-wrap:balance}
 .prob p{color:var(--muted);font-size:16px;margin-top:18px}
 .facts-note{font-size:14px;color:var(--muted);margin-top:20px}
@@ -572,7 +613,30 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
     <div class="label rv">El desafío</div>
     <h2 class="rv" style="margin-top:22px;max-width:760px">¿Te pasa algo de esto?</h2>
     <div class="probs">
-      <div class="prob rv"><h3>«Meta y Google suman más ventas que mi tienda»</h3><p>Las dos plataformas pueden atribuirse la misma compra. Partimos de tus pedidos reales para saber qué ventas trajo la pauta.</p></div>
+      <div class="prob d-card rv"><h3>«Meta y Google suman más ventas que mi tienda»</h3><p id="d-parrafo" hidden>Las dos plataformas pueden atribuirse la misma compra. Partimos de tus pedidos reales para saber qué ventas trajo la pauta.</p>
+        <div class="d-sint" id="d-sint"><small>Ejemplo ilustrativo</small>
+          <div class="d-s"><span>Compras según Meta y Google</span><b>300</b><i aria-hidden="true" style="width:100%"></i></div>
+          <div class="d-s"><span>Pedidos pagados en la tienda</span><b>235</b><i aria-hidden="true" class="t" style="width:78.333%"></i></div>
+          <div class="d-s2"><b>+65</b> <span>(+27,7% sobre la tienda)</span></div></div>
+        <button type="button" class="d-btn" id="d-abrir" aria-expanded="false" aria-controls="demo" hidden>Probar con mis números</button>
+      </div>
+      <div class="demo" id="demo" role="region" aria-label="Comparación con tus números" tabindex="-1" hidden>
+          <div class="d-top"><span class="d-tag" id="d-tag">Ejemplo ilustrativo</span><button type="button" class="d-btn" id="d-cerrar">Cerrar</button></div>
+          <div class="d-campos">
+            <div class="d-f"><label for="d-meta">Compras según Meta</label><input id="d-meta" type="text" inputmode="numeric" autocomplete="off" maxlength="11" value="180" aria-describedby="d-meta-e"><span class="d-e" id="d-meta-e"></span></div>
+            <div class="d-f"><label for="d-google">Compras según Google</label><input id="d-google" type="text" inputmode="numeric" autocomplete="off" maxlength="11" value="120" aria-describedby="d-google-e"><span class="d-e" id="d-google-e"></span></div>
+            <div class="d-f"><label for="d-tienda">Pedidos pagados en tu tienda</label><input id="d-tienda" type="text" inputmode="numeric" autocomplete="off" maxlength="11" value="235" aria-describedby="d-tienda-e"><span class="d-e" id="d-tienda-e"></span></div>
+            <p>El cálculo se hace en tu navegador: no enviamos ni guardamos estos números. <button type="button" class="d-btn" id="d-volver">Restablecer ejemplo</button></p>
+          </div>
+          <div class="d-fila"><div class="d-cab"><span>Compras atribuidas por Meta y Google</span><b id="d-plat">300</b></div>
+            <div class="d-barra" aria-hidden="true"><i class="m" id="d-bm" style="width:60%"></i><i class="g" id="d-bg" style="width:40%"></i><i class="x" id="d-bx1" style="width:0"></i></div>
+            <div class="d-ley"><span class="m">Meta <span id="d-vm">180</span></span><span class="g">Google <span id="d-vg">120</span></span></div></div>
+          <div class="d-fila"><div class="d-cab"><span>Pedidos pagados en la tienda</span><b id="d-tien">235</b></div>
+            <div class="d-barra" aria-hidden="true"><i class="t" id="d-bt" style="width:78.333%"></i><i class="x" id="d-bx2" style="width:21.667%"></i></div></div>
+          <div class="d-res"><b id="d-dif">+65</b><div><strong id="d-pct">+27,7% sobre los pedidos de la tienda</strong><p id="d-exp">Meta y Google informan 65 compras más que la tienda. La diferencia sola no demuestra que haya duplicados ni ventas incrementales.</p></div></div>
+          <p class="d-pie"><strong>Qué revisaríamos:</strong> IDs de pedido, fechas y ventanas de atribución. Compará siempre el mismo período y la misma fecha de referencia.</p>
+          <span class="d-sr" id="d-vivo" role="status"></span>
+      </div>
       <div class="prob rv"><h3>«Me llegan consultas, pero no cierran»</h3><p>Seguimos cada consulta hasta la venta para identificar qué campañas traen clientes y dónde se frena el resto.</p></div>
       <div class="prob rv"><h3>«Vendo más y me queda menos»</h3><p>Revisamos margen, envío y pauta para decidir qué productos conviene impulsar.</p></div>
     </div>
@@ -586,8 +650,8 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
     <div class="cases">
       <article class="case rv"><small>Vitahub · Ecommerce, México</small><div class="big">+123%</div><h3>en ventas desde pauta, con 15% más de inversión</h3><ul class="kpis"><li>Ventas desde pauta<b>143 → 319</b></li><li>Costo por venta<b>MXN 598 → 307</b></li><li>Órdenes totales de la tienda<b>215 → 410</b></li><li>Plazo<b>En seis meses</b></li></ul></article>
       <article class="case rv"><small>Fintech de préstamos · República Dominicana</small><div class="big">−43%</div><h3>en costo por cliente aprobado</h3><ul class="kpis"><li>Costo por cliente aprobado<b>USD 2,14 → 1,22</b></li><li>Costo por venta<b>USD 4,00 → 2,37</b></li><li>Aprobados por mes desde Google Ads<b>553 → 1.490</b></li></ul></article>
-      <article class="case rv"><small>Retail · Argentina</small><div class="big">10,1</div><h3>de ROAS, frente a un objetivo de 7,9</h3><ul class="kpis"><li>ROAS, objetivo y resultado<b>7,9 → 10,1</b></li></ul></article>
-      <article class="case rv"><small>Ecommerce de lencería</small><div class="big">+62%</div><h3>en facturación diaria</h3><ul class="kpis"><li>Facturación por día, en millones<b>$1,11 → $1,80</b></li></ul></article>
+      <article class="case rv"><small>Retail · Argentina</small><div class="big">+66%</div><h3>en facturación atribuida a la pauta, con 36% menos de inversión</h3><p class="case-n">Enero y febrero frente a noviembre y diciembre</p><ul class="kpis"><li>ROAS<b>6,2× → 16×</b></li></ul></article>
+      <article class="case rv"><small>Ecommerce de lencería</small><div class="big">+62%</div><h3>en facturación diaria promedio</h3><p class="case-n">Del promedio de mayo al de los primeros 12 días de julio</p><ul class="kpis"><li>Facturación de la tienda en 73 días<b>Más de $100 millones</b></li></ul></article>
     </div>
   </div>
 </section>
@@ -859,6 +923,62 @@ const CONFIG = {
     }
     btn.disabled = false; t.textContent = "Enviar consulta";
   });
+})();
+</script>
+<script>
+/* demo «El desafío»: cálculo local, sin envíos, eventos ni almacenamiento */
+(function(){
+  const $ = id => document.getElementById("d-" + id), ids = ["meta","google","tienda"], base = {meta: 180, google: 120, tienda: 235};
+  const nf = new Intl.NumberFormat("es-AR", {useGrouping: "always"}), n1 = new Intl.NumberFormat("es-AR", {minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "always"});
+  /* entero de 0 en adelante; acepta punto de miles (1.200). null = vacío, NaN = inválido */
+  const leer = t => { t = t.trim(); if (!t) return null; return /^\d{1,9}$/.test(t) || /^\d{1,3}(\.\d{3}){1,2}$/.test(t) ? Number(t.replace(/\./g, "")) : NaN; };
+  const compras = n => nf.format(n) + (n === 1 ? " compra" : " compras");
+  let espera;
+  function pintar(){
+    const v = {}; let falta = false, mal = false;
+    ids.forEach(k => {
+      v[k] = leer($(k).value);
+      const error = Number.isNaN(v[k]);
+      if (error) { mal = true; $(k).setAttribute("aria-invalid", "true"); } else $(k).removeAttribute("aria-invalid");
+      if (v[k] === null) falta = true;
+      $(k + "-e").textContent = error ? "Usá un entero de 0 en adelante, sin decimales." : "";
+    });
+    const ok = !falta && !mal, ver = x => x === null || Number.isNaN(x) ? "—" : nf.format(x);
+    const plat = v.meta + v.google, dif = plat - v.tienda, max = ok ? Math.max(plat, v.tienda) : 0, w = x => max ? (x / max * 100) + "%" : "0";
+    $("tag").textContent = ids.every(k => v[k] === base[k]) ? "Ejemplo ilustrativo" : "Con tus números";
+    $("vm").textContent = ver(v.meta); $("vg").textContent = ver(v.google); $("tien").textContent = ver(v.tienda);
+    $("plat").textContent = ver(v.meta) === "—" || ver(v.google) === "—" ? "—" : nf.format(plat);
+    $("bm").style.width = w(v.meta); $("bg").style.width = w(v.google); $("bt").style.width = w(v.tienda);
+    $("bx1").style.width = w(Math.max(-dif, 0)); $("bx2").style.width = w(Math.max(dif, 0));
+    let d = "—", p, e;
+    if (!ok) { p = mal ? "Hay un número para corregir" : "Falta un dato para comparar"; e = mal ? "Corregí el número marcado." : "Completá los tres números. Si no hubo compras, poné 0."; }
+    else {
+      const a = Math.abs(dif), sg = dif > 0 ? "+" : dif < 0 ? "−" : "", r = v.tienda ? a / v.tienda * 100 : 0;
+      d = sg + nf.format(a);
+      p = !v.tienda ? "Sin porcentaje: la tienda tiene 0 pedidos" : (a && r < .05 ? "Menos de 0,1% de diferencia con la tienda" : sg + (a ? n1.format(r) : "0") + "% sobre los pedidos de la tienda");
+      if (!plat && !v.tienda) e = "No hay compras ni pedidos para comparar en este período.";
+      else if (!v.tienda) e = "Meta y Google informan " + compras(plat) + " y la tienda, ninguna. Primero revisaríamos si los pedidos se están registrando bien.";
+      else if (dif > 0) e = "Meta y Google informan " + compras(a) + " más que la tienda. La diferencia sola no demuestra que haya duplicados ni ventas incrementales.";
+      else if (dif < 0) e = "Meta y Google informan " + compras(a) + " menos que la tienda. Puede haber ventas de otros canales o compras sin medir: la diferencia sola no lo demuestra.";
+      else e = "Los totales coinciden, pero eso no confirma que sean los mismos pedidos ni que la pauta los haya generado.";
+    }
+    $("dif").textContent = d; $("pct").textContent = p; $("exp").textContent = e;
+    return (d === "—" ? "" : "Diferencia: " + d + ". ") + p + ". " + e;
+  }
+  const cambio = () => { const t = pintar(); clearTimeout(espera); espera = setTimeout(() => { $("vivo").textContent = t; }, 700); };
+  ids.forEach(k => $(k).addEventListener("input", cambio));
+  const panel = document.getElementById("demo");
+  const alternar = abre => {
+    panel.hidden = !abre; $("sint").hidden = abre; $("parrafo").hidden = !abre; $("abrir").setAttribute("aria-expanded", abre);
+    if (abre) { panel.focus({preventScroll: true}); panel.scrollIntoView({block: "nearest"}); }
+    else { $("abrir").focus({preventScroll: true}); $("abrir").scrollIntoView({block: "nearest"}); }
+  };
+  $("abrir").hidden = false;
+  $("abrir").addEventListener("click", () => alternar(panel.hidden));
+  $("cerrar").addEventListener("click", () => alternar(false));
+  panel.addEventListener("keydown", e => { if (e.key === "Escape") alternar(false); });
+  $("volver").addEventListener("click", () => { ids.forEach(k => $(k).value = base[k]); cambio(); });
+  pintar();
 })();
 </script>
 </body>
