@@ -100,6 +100,8 @@ header.scrolled{background:rgba(244,242,237,.97);backdrop-filter:blur(14px);-web
 .fact+.fact{padding-left:24px;border-left:1px solid var(--line)}
 .fact b{display:block;font-family:var(--num);font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.02em}
 .fact span{font-size:14px;color:var(--muted)}
+.cuenta{display:inline-grid;justify-items:end;font-style:normal;font-variant-numeric:tabular-nums}
+.cuenta::after{content:attr(data-fin);height:0;overflow:hidden;visibility:hidden}
 
 /* marquee */
 .clients{padding:36px 0;border-block:1px solid var(--line);overflow:hidden}
@@ -428,9 +430,87 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   #problemas{padding-top:40px!important}
   .faq p{max-width:640px}
 }
+/* escritorio: cada bloque ocupa la pantalla; los tamaños se ajustan al alto disponible (svh) */
+@media (min-width:961px){
+  html{scroll-padding-top:0}
+  main>section,main>.bloque{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(84px,11svh,132px) 0 clamp(20px,4.5svh,72px)!important}
+  main>section>.wrap,.bloque>.wrap,.bloque>section>.wrap{width:100%}
+  .bloque>section{padding:0!important}
+  main h2.rv,#contacto h2{font-size:clamp(34px,min(4.2vw,6.2svh),64px);margin-top:clamp(10px,1.8svh,22px)!important}
+  main .bloque h2.rv,#resultados h2.rv,#planes h2.rv{max-width:none!important}
+  /* portada: título al centro y cifras al pie */
+  #inicio>.wrap{flex:1;display:flex;flex-direction:column}
+  #inicio .hero-grid{flex:1}
+  #inicio.hero h1{font-size:clamp(44px,min(4.85vw,9.4svh),76px);margin:clamp(12px,2.2svh,26px) 0 clamp(14px,2.6svh,30px)}
+  #inicio .ctas{margin-top:clamp(18px,3.8svh,44px)}
+  .trazo{max-width:min(540px,68svh)}
+  .facts{margin-top:clamp(18px,4svh,52px)}
+  .facts-note{margin-top:clamp(8px,1.8svh,20px)}
+  .fact{padding-top:clamp(12px,2.2svh,24px)}
+  /* desafío */
+  .probs{margin-top:clamp(24px,5svh,56px)}
+  .prob{min-height:clamp(0px,34svh,400px);padding:clamp(24px,3.4svh,38px) clamp(24px,2vw,36px)}
+  .prob p{font-size:clamp(16px,1.7svh,19px)}
+  /* resultados */
+  .cases{margin-top:clamp(16px,3.4svh,40px)}
+  .case{padding:clamp(14px,2.4svh,28px) 30px clamp(6px,1.2svh,14px)}
+  .case .big{font-size:clamp(44px,min(6.4vw,7.8svh),88px);margin:clamp(4px,1.2svh,14px) 0 clamp(4px,.8svh,8px)}
+  .case .case-n{margin-top:clamp(3px,.7svh,8px)}
+  .kpis{padding-top:clamp(6px,1.6svh,18px)}
+  .kpis li{padding:clamp(4px,.8svh,9px) 0}
+  /* trayectoria + servicios */
+  .clients{padding:clamp(10px,2.2svh,28px) 0;margin-bottom:clamp(18px,4svh,56px)}
+  .clients .label{margin-bottom:4px}
+  .clients-sub{max-width:none;margin-bottom:clamp(8px,1.8svh,22px)}
+  .svc-list{margin-top:clamp(12px,3svh,40px)}
+  .lite .svc{padding:clamp(9px,1.9svh,26px) 0;align-items:center}
+  .svc h3{font-size:clamp(23px,min(3vw,3.5svh),38px)}
+  .lite .svc p{font-size:clamp(16px,1.9svh,18px)}
+  .svc-note{margin-top:clamp(8px,1.8svh,24px)}
+  /* proceso + cierre */
+  .steps{margin-top:clamp(16px,3.6svh,44px)}
+  .step{padding:clamp(14px,2.4svh,28px) 20px clamp(14px,2.4svh,28px)}
+  .step .bar{margin:clamp(10px,2svh,26px) 0 clamp(10px,1.8svh,22px)}
+  .step .get{margin-top:clamp(8px,1.6svh,18px);padding-top:clamp(8px,1.4svh,14px)}
+  .bloque>.wrap{margin-top:clamp(14px,2.6svh,32px)}
+  .band{padding:clamp(22px,4.4svh,64px) clamp(32px,4vw,72px)}
+  .band h2{font-size:clamp(26px,min(3.6vw,4.4svh),48px)}
+  /* planes */
+  .plans{margin-top:clamp(16px,3.6svh,48px)}
+  .plan{padding:clamp(16px,2.8svh,34px) 28px}
+  .plan h3{font-size:clamp(23px,min(2.2vw,3.4svh),33px);margin:clamp(6px,1.6svh,20px) 0 clamp(6px,1.3svh,16px)}
+  .plan ul{margin:clamp(10px,2svh,26px) 0 clamp(12px,2.2svh,30px)}
+  .plan li{padding:clamp(5px,1svh,11px) 0}
+  .plan .btn{height:clamp(44px,5.6svh,52px);flex:none}
+  /* preguntas y contacto */
+  .faq summary{padding:clamp(14px,2.4svh,26px) 0}
+  .contact-grid{margin-top:clamp(8px,1.6svh,20px)}
+  .contact-info{margin-top:clamp(18px,3.4svh,40px)}
+  #contacto h2{text-wrap:balance}
+  #form{padding:clamp(18px,3svh,40px) clamp(24px,2.6vw,40px);gap:clamp(8px,1.5svh,16px) 16px}
+  #form .f{gap:clamp(3px,.6svh,6px)}
+  #form .f input,#form .f select{padding-top:clamp(8px,1.3svh,13px);padding-bottom:clamp(8px,1.3svh,13px)}
+  #form textarea{min-height:0;height:clamp(64px,11svh,120px)}
+  footer{padding:56px 0 32px}
+}
+@media (min-width:961px) and (max-height:1000px){.cases{grid-auto-rows:auto}}
+@media (min-width:961px) and (max-height:900px){
+  #resultados{padding-top:84px!important;padding-bottom:18px!important}
+  .case h3{font-size:clamp(18px,1.4vw,20px)}.case .big{font-size:clamp(40px,6.6svh,56px)}.kpis li{padding:clamp(3px,.65svh,6px) 0}
+}
+@media (min-width:961px) and (max-height:740px){
+  main>section,main>.bloque{padding-top:80px!important;padding-bottom:12px!important}
+  main h2.rv,#contacto h2{font-size:32px}
+  .cases,.probs,.plans,.steps{gap:10px}
+  .cases{margin-top:12px}
+  .case{padding-top:10px}.case .big{font-size:36px;margin:2px 0}.case h3{font-size:18px}.case small,.kpis li{font-size:14px}.kpis li{padding:3px 0}
+  .clients{margin-bottom:12px}.clients .label{display:none}.lite .svc{padding:8px 0}
+  .ci{padding:14px 0}#form textarea{height:52px}#form .btn{height:46px}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .rv,.rv>*,.rv .fact,.rv .bar i,.rv svg.bg,.hero h1.split .w>span,.hero .hero-copy-in{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
+  .band svg.bg{opacity:.12!important}
   .rv::after{transform:none!important}
   .label.rv::before{transform:none!important}
 }
@@ -613,7 +693,7 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
     <div class="label rv">El desafío</div>
     <h2 class="rv" style="margin-top:22px;max-width:760px">¿Te pasa algo de esto?</h2>
     <div class="probs">
-      <div class="prob d-card rv"><h3>«Meta y Google suman más ventas que mi tienda»</h3><p id="d-parrafo" hidden>Las dos plataformas pueden atribuirse la misma compra. Partimos de tus pedidos reales para saber qué ventas trajo la pauta.</p>
+      <div class="prob d-card rv"><h3>"Meta y Google suman más ventas que mi tienda"</h3><p id="d-parrafo" hidden>Las dos plataformas pueden atribuirse la misma compra. Partimos de tus pedidos reales para saber qué ventas trajo la pauta.</p>
         <div class="d-sint" id="d-sint"><small>Ejemplo ilustrativo</small>
           <div class="d-s"><span>Compras según Meta y Google</span><b>300</b><i aria-hidden="true" style="width:100%"></i></div>
           <div class="d-s"><span>Pedidos pagados en la tienda</span><b>235</b><i aria-hidden="true" class="t" style="width:78.333%"></i></div>
@@ -637,8 +717,8 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
           <p class="d-pie"><strong>Qué revisaríamos:</strong> IDs de pedido, fechas y ventanas de atribución. Compará siempre el mismo período y la misma fecha de referencia.</p>
           <span class="d-sr" id="d-vivo" role="status"></span>
       </div>
-      <div class="prob rv"><h3>«Me llegan consultas, pero no cierran»</h3><p>Seguimos cada consulta hasta la venta para identificar qué campañas traen clientes y dónde se frena el resto.</p></div>
-      <div class="prob rv"><h3>«Vendo más y me queda menos»</h3><p>Revisamos margen, envío y pauta para decidir qué productos conviene impulsar.</p></div>
+      <div class="prob rv"><h3>"Me llegan consultas, pero no cierran"</h3><p>Seguimos cada consulta hasta la venta para identificar qué campañas traen clientes y dónde se frena el resto.</p></div>
+      <div class="prob rv"><h3>"Vendo más y me queda menos"</h3><p>Revisamos margen, envío y pauta para decidir qué productos conviene impulsar.</p></div>
     </div>
   </div>
 </section>
@@ -656,6 +736,7 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   </div>
 </section>
 
+<div class="bloque" id="servicios">
 <div class="clients" id="trayectoria" aria-label="Trayectoria">
   <div class="label">Trayectoria</div>
   <p class="clients-sub">Marcas que gestionó nuestro fundador en agencias y equipos internos, antes de Simetrix.</p>
@@ -665,7 +746,7 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   </div>
 </div>
 
-<section class="lite" id="servicios">
+<section class="lite">
   <div class="wrap">
     <div class="svc-head">
       <div>
@@ -684,7 +765,10 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
   </div>
 </section>
 
-<section id="proceso" style="padding-top:0">
+</div>
+
+<div class="bloque" id="proceso">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="label rv">Proceso</div>
     <h2 class="rv" style="margin-top:22px;max-width:860px">Cómo decidimos dónde invertir y qué mejorar</h2>
@@ -704,6 +788,7 @@ form.rv>:nth-child(5){transition-delay:.24s}form.rv>:nth-child(6){transition-del
     <h2>Entender antes de ejecutar. <br>Medir para decidir. <br>Optimizar para crecer.</h2>
     <a href="#contacto" class="btn">Hablemos <svg><use href="#arrow"/></svg></a>
   </div>
+</div>
 </div>
 
 <section id="planes">
@@ -862,13 +947,23 @@ const CONFIG = {
     after.forEach((sel, k) => { const el = document.querySelector(sel); if (el) { el.classList.add("hero-copy-in"); el.style.animationDelay = (k === 0 ? 0 : 0.45 + k * 0.12) + "s"; } });
   }
 
-  // cifras: "+10" cuenta de 0 a 10
+  // «12 años» y «14 países»: muestran cada entero durante 3,2 s, a ritmo parejo y con freno suave al final; arrancan una sola vez, al verse
   const countUp = root => root.querySelectorAll(".fact b").forEach(b => {
-    const m = b.textContent.match(/^()(\d+)( .*)$/); if (!m) return;
-    const end = +m[2], t0 = performance.now(), d = 1100;
-    const tick = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3);
-      b.textContent = m[1] + Math.round(end * e) + m[3]; if (p < 1) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick);
+    const m = b.textContent.match(/^(\d+)( .*)$/); if (!m) return;
+    const fin = +m[1], total = 3200, pesos = Array.from({length: fin}, (_, k) => 1 + [.6, .35, .15][fin - 1 - k] || 1);
+    const paso = total / pesos.reduce((x, y) => x + y), n = document.createElement("i");
+    n.className = "cuenta"; n.dataset.fin = fin; n.textContent = 0; b.textContent = ""; b.append(n, m[2]);
+    const ver = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      ver.disconnect();
+      let k = 0, sig = performance.now() + 450 + pesos[0] * paso; // 450 ms: espera a que el bloque termine de aparecer
+      const tick = t => {
+        if (t >= sig) { n.textContent = ++k; if (k === fin) return; sig = Math.max(sig, t - 100) + pesos[k] * paso; }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }, {threshold: .5});
+    ver.observe(b);
   });
 
   const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
@@ -979,6 +1074,72 @@ const CONFIG = {
   panel.addEventListener("keydown", e => { if (e.key === "Escape") alternar(false); });
   $("volver").addEventListener("click", () => { ids.forEach(k => $(k).value = base[k]); cambio(); });
   pintar();
+})();
+</script>
+<script>
+/* escritorio: un gesto de scroll lleva al bloque siguiente. Si un bloque es más alto que la pantalla, primero se recorre normal */
+(function(){
+  const activo = matchMedia("(min-width:961px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)");
+  const raiz = document.documentElement, bloques = [...document.querySelectorAll("main>section,main>.bloque")];
+  const DUR = 850, suave = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  let anim = 0, finAnim = 0, antes = 0, ultimo = 0, suma = 0, usado = false;
+  const poner = y => scrollTo({top: y, behavior: "instant"});
+  const maximo = () => raiz.scrollHeight - innerHeight;
+  function ir(y){
+    const desde = scrollY, t0 = performance.now(); y = Math.max(0, Math.min(y, maximo()));
+    cancelAnimationFrame(anim);
+    const paso = t => {
+      const p = Math.min(1, Math.max(0, (t - t0) / DUR)); poner(desde + (y - desde) * suave(p));
+      if (p < 1) anim = requestAnimationFrame(paso); else { anim = 0; finAnim = performance.now(); }
+    };
+    anim = requestAnimationFrame(paso);
+  }
+  /* devuelve el destino, o null si todavía queda bloque por recorrer */
+  function destino(dir){
+    const y = scrollY, m = bloques.map(b => { const top = Math.round(b.getBoundingClientRect().top + y); return {top, fin: Math.max(top, top + b.offsetHeight - innerHeight)}; });
+    const act = m.filter(b => b.top <= y + 2).pop() || m[0], alto = act.fin > act.top + 2;
+    if (dir > 0) {
+      if (alto && y < act.fin - 2) return {libre: act.fin - y};
+      const sig = m.find(b => b.top > y + 2); return {y: sig ? sig.top : maximo()};
+    }
+    if (alto && y > act.top + 2 && y <= act.fin + 2) return {libre: y - act.top};
+    if (y > act.fin + 2) return {y: act.fin};
+    const ant = m.filter(b => b.top < y - 2).pop(); return {y: ant ? ant.fin : 0};
+  }
+  addEventListener("wheel", e => {
+    if (!activo.matches || e.ctrlKey || e.metaKey || e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || !e.deltaY || document.body.classList.contains("menu-open")) return;
+    const caja = e.target.closest && e.target.closest("textarea");
+    if (caja && caja.scrollHeight > caja.clientHeight + 1) return;
+    const ahora = performance.now(), dy = e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? innerHeight : 1), abs = Math.abs(dy), dir = Math.sign(dy);
+    /* gesto nuevo: hubo pausa, cambió el sentido, volvió a acelerar o es una rueda que sigue girando. La inercia del trackpad siempre frena */
+    const pausa = ahora - antes > 160, giro = dir !== Math.sign(ultimo), acelera = abs > Math.abs(ultimo) * 1.4 + 6, rueda = abs >= 50 && dy === ultimo;
+    antes = ahora; ultimo = dy;
+    if (anim) { e.preventDefault(); return; }
+    if (pausa || giro || (ahora - finAnim > 60 && (acelera || rueda))) { suma = 0; usado = false; }
+    const d = destino(dir);
+    if (d.libre) { if (usado) { e.preventDefault(); return; } if (abs >= d.libre) { e.preventDefault(); poner(scrollY + dir * d.libre); usado = true; } return; }
+    e.preventDefault();
+    if (usado) return;
+    suma += abs; if (suma < 8) return;
+    usado = true; if (Math.abs(d.y - scrollY) > 2) ir(d.y);
+  }, {passive: false});
+  addEventListener("keydown", e => {
+    if (!activo.matches || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+    const dir = e.key === "PageDown" || (e.key === " " && !e.shiftKey) ? 1 : e.key === "PageUp" || (e.key === " " && e.shiftKey) ? -1 : 0;
+    if (!dir || e.target.closest("a,button,input,select,textarea,summary,[contenteditable]")) return;
+    const d = destino(dir); if (d.libre) return;
+    e.preventDefault(); if (!anim) ir(d.y);
+  });
+  /* al cambiar el tamaño de la ventana, el bloque visible sigue alineado */
+  let espera, cual = 0;
+  addEventListener("scroll", () => { if (!espera) bloques.forEach((b, k) => { if (Math.abs(b.getBoundingClientRect().top) < 3) cual = k; }); }, {passive: true});
+  let ancho = innerWidth, alto = innerHeight;
+  addEventListener("resize", () => {
+    if (!activo.matches || (innerWidth === ancho && innerHeight === alto)) return;
+    if (!espera && Math.abs(bloques[cual].getBoundingClientRect().top) > innerHeight / 2) { ancho = innerWidth; alto = innerHeight; return; }
+    ancho = innerWidth; alto = innerHeight; clearTimeout(espera);
+    espera = setTimeout(() => { espera = 0; if (!anim) poner(scrollY + bloques[cual].getBoundingClientRect().top); }, 150);
+  });
 })();
 </script>
 </body>
